@@ -1274,14 +1274,44 @@ def scaling_notes(rows):
     return notes
 
 
+# def compute_combined_totals(rows, sizes):
+#     """Return per-size combined seconds (excluding plain_python baseline) and combined MB."""
+#     stages_for_time = ("ingest", "process", "hbase_load", "aggregate", "hive_build", "hive_query", "lookup")
+#     combined_time = {}
+#     stage_breakdown = {s: [] for s in stages_for_time}
+
+#     for n in sizes:
+#         total_s = 0.0
+#         for s in stages_for_time:
+#             med = medians(rows, s)
+#             stage_s = 0.0
+#             for v, by_n in med.items():
+#                 if s == "aggregate" and v == "plain_python":
+#                     continue
+#                 if n in by_n:
+#                     stage_s += by_n[n]
+#             stage_breakdown[s].append(round(stage_s, 2))
+#             total_s += stage_s
+#         combined_time[n] = round(total_s, 2)
+
+#     storage_med = medians(rows, "storage", "bytes")
+#     combined_mb = {}
+#     for n in sizes:
+#         total_bytes = sum(by_n.get(n, 0.0) for by_n in storage_med.values())
+#         combined_mb[n] = round(total_bytes / 1e6, 2)
+
+#     return combined_time, stage_breakdown, combined_mb
 def compute_combined_totals(rows, sizes):
-    """Return per-size combined seconds (excluding plain_python baseline) and combined MB."""
+    """Return variant-summed time per size, sequential non-query time per size, breakdown, and MB."""
     stages_for_time = ("ingest", "process", "hbase_load", "aggregate", "hive_build", "hive_query", "lookup")
+    sequential_stages = ("ingest", "process", "hbase_load", "aggregate", "hive_build", "lookup")
     combined_time = {}
+    sequential_time = {}
     stage_breakdown = {s: [] for s in stages_for_time}
 
     for n in sizes:
         total_s = 0.0
+        seq_s = 0.0
         for s in stages_for_time:
             med = medians(rows, s)
             stage_s = 0.0
@@ -1292,7 +1322,10 @@ def compute_combined_totals(rows, sizes):
                     stage_s += by_n[n]
             stage_breakdown[s].append(round(stage_s, 2))
             total_s += stage_s
+            if s in sequential_stages:
+                seq_s += stage_s
         combined_time[n] = round(total_s, 2)
+        sequential_time[n] = round(seq_s, 2)
 
     storage_med = medians(rows, "storage", "bytes")
     combined_mb = {}
@@ -1300,27 +1333,56 @@ def compute_combined_totals(rows, sizes):
         total_bytes = sum(by_n.get(n, 0.0) for by_n in storage_med.values())
         combined_mb[n] = round(total_bytes / 1e6, 2)
 
-    return combined_time, stage_breakdown, combined_mb
+    return combined_time, sequential_time, stage_breakdown, combined_mb
 
+
+# def dataset_impact_rows(rows, sizes):
+#     """Compare how each dataset size affected total time & size relative to the smallest run."""
+#     combined_time, _, combined_mb = compute_combined_totals(rows, sizes)
+#     base_n = sizes[0]
+#     base_t = max(combined_time[base_n], 0.001)
+#     base_m = max(combined_mb[base_n], 0.001)
+#     out = []
+#     for n in sizes:
+#         t = combined_time[n]
+#         m = combined_mb[n]
+#         t_delta = ((t - combined_time[base_n]) / base_t) * 100
+#         m_delta = ((m - combined_mb[base_n]) / base_m) * 100
+#         out.append({
+#             "rows": n,
+#             "label": label_size(n),
+#             "time_s": t,
+#             "size_mb": m,
+#             "data_mult": f"{n / base_n:.1f}x",
+#             "time_mult": f"{t / base_t:.2f}x",
+#             "size_mult": f"{m / base_m:.2f}x",
+#             "time_delta_pct": f"{t_delta:+.1f}%",
+#             "size_delta_pct": f"{m_delta:+.1f}%",
+#         })
+#     return out
 
 def dataset_impact_rows(rows, sizes):
     """Compare how each dataset size affected total time & size relative to the smallest run."""
-    combined_time, _, combined_mb = compute_combined_totals(rows, sizes)
+    combined_time, sequential_time, _, combined_mb = compute_combined_totals(rows, sizes)
     base_n = sizes[0]
     base_t = max(combined_time[base_n], 0.001)
+    base_seq = max(sequential_time[base_n], 0.001)
     base_m = max(combined_mb[base_n], 0.001)
     out = []
     for n in sizes:
         t = combined_time[n]
+        seq = sequential_time[n]
         m = combined_mb[n]
         t_delta = ((t - combined_time[base_n]) / base_t) * 100
         m_delta = ((m - combined_mb[base_n]) / base_m) * 100
         out.append({
             "rows": n,
             "label": label_size(n),
+            "seq_time_s": seq,
             "time_s": t,
             "size_mb": m,
             "data_mult": f"{n / base_n:.1f}x",
+            "seq_mult": f"{seq / base_seq:.2f}x",
             "time_mult": f"{t / base_t:.2f}x",
             "size_mult": f"{m / base_m:.2f}x",
             "time_delta_pct": f"{t_delta:+.1f}%",
@@ -1332,9 +1394,15 @@ def dataset_impact_rows(rows, sizes):
 def build_dashboard_html(results, rows, sizes, zones, alert_counts, faulty_sensors, checks, machine_info):
     largest = sizes[-1]
     size_labels = [label_size(n) for n in sizes]
-    combined_time, stage_breakdown, combined_mb = compute_combined_totals(rows, sizes)
+    # combined_time, stage_breakdown, combined_mb = compute_combined_totals(rows, sizes)
+    # impact = dataset_impact_rows(rows, sizes)
+
+    # grand_total_time_s = round(sum(combined_time.values()), 2)
+    # grand_total_size_mb = round(sum(combined_mb.values()), 2)
+    combined_time, sequential_time, stage_breakdown, combined_mb = compute_combined_totals(rows, sizes)
     impact = dataset_impact_rows(rows, sizes)
 
+    grand_seq_time_s = round(sum(sequential_time.values()), 2)
     grand_total_time_s = round(sum(combined_time.values()), 2)
     grand_total_size_mb = round(sum(combined_mb.values()), 2)
 
@@ -1350,6 +1418,7 @@ def build_dashboard_html(results, rows, sizes, zones, alert_counts, faulty_senso
 
     payload = {
         "sizes": size_labels,
+        "sequential_time": [sequential_time[n] for n in sizes],
         "combined_time": [combined_time[n] for n in sizes],
         "combined_mb": [combined_mb[n] for n in sizes],
         "stage_breakdown": stage_breakdown,
@@ -1371,9 +1440,16 @@ def build_dashboard_html(results, rows, sizes, zones, alert_counts, faulty_senso
         ],
     }
 
+    # impact_html = "\n".join(
+    #     f"<tr><td><strong>{html.escape(r['label'])}</strong></td><td>{r['data_mult']}</td>"
+    #     f"<td>{r['time_s']:.2f}s</td><td>{r['time_mult']} ({r['time_delta_pct']})</td>"
+    #     f"<td>{r['size_mb']:.2f} MB</td><td>{r['size_mult']} ({r['size_delta_pct']})</td></tr>"
+    #     for r in impact
+    # )
     impact_html = "\n".join(
         f"<tr><td><strong>{html.escape(r['label'])}</strong></td><td>{r['data_mult']}</td>"
-        f"<td>{r['time_s']:.2f}s</td><td>{r['time_mult']} ({r['time_delta_pct']})</td>"
+        f"<td>{r['seq_time_s']:.2f}s ({r['seq_mult']})</td>"
+        f"<td>{r['time_s']:.2f}s ({r['time_mult']}, {r['time_delta_pct']})</td>"
         f"<td>{r['size_mb']:.2f} MB</td><td>{r['size_mult']} ({r['size_delta_pct']})</td></tr>"
         for r in impact
     )
@@ -1519,7 +1595,10 @@ def build_dashboard_html(results, rows, sizes, zones, alert_counts, faulty_senso
   <section class="kpis">
     <div class="kpi"><div class="label">Irrigate Now</div><div class="val" style="color:#f87171">{html.escape(', '.join(irrigate_zones) or 'None')}</div><div class="sub">{sum(alert_counts.values())} heat/drought alerts</div></div>
     <div class="kpi"><div class="label">Faulty Sensors</div><div class="val" style="color:#f472b6">{len(faulty_sensors)}</div><div class="sub">Flagged for repair</div></div>
+    <!--
     <div class="kpi"><div class="label">Combined Time (All Sizes)</div><div class="val" style="color:#93c5fd">{grand_total_time_s:,.2f}s</div><div class="sub">Medians across {', '.join(size_labels)}</div></div>
+    -->
+    <div class="kpi"><div class="label">Sequential Time (No Queries)</div><div class="val" style="color:#93c5fd">{grand_seq_time_s:,.2f}s</div><div class="sub">Benchmark sum (all variants): {grand_total_time_s:,.2f}s</div></div>
     <div class="kpi"><div class="label">Combined Storage (All Sizes)</div><div class="val" style="color:#c4b5fd">{grand_total_size_mb:,.2f} MB</div><div class="sub">One replica across all formats</div></div>
   </section>
 
@@ -1542,7 +1621,10 @@ def build_dashboard_html(results, rows, sizes, zones, alert_counts, faulty_senso
 
   <div class="card">
     <h2>Dataset Comparison &amp; Scaling Impact</h2>
+    <!--
     <table><thead><tr><th>Dataset</th><th>Data Growth</th><th>Combined Time</th><th>Time Impact</th><th>Combined Size</th><th>Size Impact</th></tr></thead><tbody>{impact_html}</tbody></table>
+    -->
+    <table><thead><tr><th>Dataset</th><th>Data Growth</th><th>Sequential Time</th><th>Benchmark Sum</th><th>Combined Size</th><th>Size Impact</th></tr></thead><tbody>{impact_html}</tbody></table>
   </div>
 
   {"".join(perf_tables_html)}
@@ -1556,10 +1638,17 @@ def build_dashboard_html(results, rows, sizes, zones, alert_counts, faulty_senso
 
   <div class="card">
     <h2>Final Combined Totals (All Datasets Combined)</h2>
+    <!--
     <div class="totals-banner">
       <div class="total-box"><div class="label">Combined Time</div><div class="big">{grand_total_time_s:,.2f} seconds</div><div class="sub">Sum of dataset medians (excludes plain_python baseline)</div></div>
       <div class="total-box"><div class="label">Combined Size</div><div class="big">{grand_total_size_mb:,.2f} MB</div><div class="sub">Sum of storage variants across {', '.join(size_labels)}</div></div>
     </div>
+    -->
+<div class="totals-banner">
+  <div class="total-box"><div class="label">Sequential Time (Excl. Queries)</div><div class="big">{grand_seq_time_s:,.2f} seconds</div><div class="sub">Ingest, clean, HBase load, MR daily, Hive builds, lookups</div></div>
+  <div class="total-box"><div class="label">Benchmark Sum (All Variants)</div><div class="big">{grand_total_time_s:,.2f} seconds</div><div class="sub">Includes all Hive query variants across {', '.join(size_labels)}</div></div>
+  <div class="total-box"><div class="label">Combined Size</div><div class="big">{grand_total_size_mb:,.2f} MB</div><div class="sub">Sum of storage variants across {', '.join(size_labels)}</div></div>
+</div>
   </div>
 
   <footer>Generated by <code>visualize.py</code> · Dark-mode report &amp; dashboard.</footer>
@@ -1591,10 +1680,31 @@ makeBar('zoneChart', D.zones.map(z => z.zone), [{{
   backgroundColor: D.zones.map(z => z.moisture < 20 ? '#991b1b' : '#1d4ed8'), borderRadius: 5
 }}], false, '%');
 
+/*
 makeBar('impactChart', D.sizes, [
   {{ label: 'Combined Time (s)', data: D.combined_time, backgroundColor: '#1d4ed8', borderRadius: 5 }},
   {{ label: 'Combined Size (MB)', data: D.combined_mb, backgroundColor: '#9d174d', borderRadius: 5 }}
 ], false, 's / MB');
+*/
+new Chart(document.getElementById('impactChart'), {{
+  type: 'bar',
+  data: {{
+    labels: D.sizes,
+    datasets: [
+      {{ label: 'Sequential Time (s)', data: D.sequential_time, backgroundColor: '#1d4ed8', borderRadius: 5, yAxisID: 'yTime' }},
+      {{ label: 'Combined Size (MB)', data: D.combined_mb, backgroundColor: '#9d174d', borderRadius: 5, yAxisID: 'ySize' }}
+    ]
+  }},
+  options: {{
+    responsive: true, maintainAspectRatio: false,
+    plugins: {{ legend: {{ position: 'top', labels: {{ color: '#e6edf7', boxWidth: 12 }} }} }},
+    scales: {{
+      yTime: {{ type: 'linear', position: 'left', title: {{ display: true, text: 'seconds', color: '#94a3b8' }}, grid: {{ color: '#232c40' }} }},
+      ySize: {{ type: 'linear', position: 'right', title: {{ display: true, text: 'MB', color: '#f9a8d4' }}, grid: {{ drawOnChartArea: false }} }},
+      x: {{ grid: {{ display: false }} }}
+    }}
+  }}
+}});
 
 makeBar('lookupChart', D.sizes, Object.entries(D.lookup_time).map(([k, v], i) => ({{ label: k, data: v, backgroundColor: C[i % C.length], borderRadius: 4 }})), true, 'sec (log)');
 makeBar('hbaseTputChart', D.sizes, Object.entries(D.hbase_tput).map(([k, v], i) => ({{ label: k, data: v, backgroundColor: C[i % C.length], borderRadius: 4 }})), true, 'rows/s (log)');
@@ -1650,7 +1760,9 @@ def build(results, run_id=None):
             failed = [c["check"] for c in data if not c["passed"]]
             checks.append([label_size(n), f"{len(data) - len(failed)}/{len(data)}", ", ".join(failed) or "-"])
 
-    combined_time, _, combined_mb = compute_combined_totals(rows, sizes)
+    # combined_time, _, combined_mb = compute_combined_totals(rows, sizes)
+    # impact = dataset_impact_rows(rows, sizes)
+    combined_time, sequential_time, _, combined_mb = compute_combined_totals(rows, sizes)
     impact = dataset_impact_rows(rows, sizes)
 
     report = ["# Pipeline results (Dark Mode Summary)\n"]
@@ -1662,10 +1774,22 @@ def build(results, run_id=None):
     if zone_chart:
         report.append(f"![zones](charts/{zone_chart})\n")
 
+    # report.append("## Dataset impact comparison\n")
+    # report.append(md_table(
+    #     ["Dataset", "Data growth", "Combined time (s)", "Time impact", "Combined size (MB)", "Size impact"],
+    #     [[r["label"], r["data_mult"], f"{r['time_s']:.2f}", f"{r['time_mult']} ({r['time_delta_pct']})",
+    #       f"{r['size_mb']:.2f}", f"{r['size_mult']} ({r['size_delta_pct']})"] for r in impact],
+    # ))
+    report.append(
+        "Note: Wall-clock runs can take tens of minutes (e.g., ~34 min on 5k) because each CLI "
+        "invocation spawns a JVM and runs single-node MapReduce jobs; `report.md` summarizes "
+        "per-stage medians.\n"
+    )
     report.append("## Dataset impact comparison\n")
     report.append(md_table(
-        ["Dataset", "Data growth", "Combined time (s)", "Time impact", "Combined size (MB)", "Size impact"],
-        [[r["label"], r["data_mult"], f"{r['time_s']:.2f}", f"{r['time_mult']} ({r['time_delta_pct']})",
+        ["Dataset", "Data growth", "Sequential time (s)", "Benchmark sum (s)", "Combined size (MB)", "Size impact"],
+        [[r["label"], r["data_mult"], f"{r['seq_time_s']:.2f} ({r['seq_mult']})",
+          f"{r['time_s']:.2f} ({r['time_mult']}, {r['time_delta_pct']})",
           f"{r['size_mb']:.2f}", f"{r['size_mult']} ({r['size_delta_pct']})"] for r in impact],
     ))
 
@@ -1690,10 +1814,17 @@ def build(results, run_id=None):
     if storage:
         report.append("### Storage (bytes, one replica)\n" + timing_table(storage, digits=0))
 
+    # report.append("## Combined totals\n")
+    # report.append(md_table(
+    #     ["Metric", "Combined total"],
+    #     [["Combined time (seconds)", f"{sum(combined_time.values()):.2f}"],
+    #      ["Combined size (MB)", f"{sum(combined_mb.values()):.2f}"]],
+    # ))
     report.append("## Combined totals\n")
     report.append(md_table(
         ["Metric", "Combined total"],
-        [["Combined time (seconds)", f"{sum(combined_time.values()):.2f}"],
+        [["Sequential time (excl. queries, seconds)", f"{sum(sequential_time.values()):.2f}"],
+         ["Benchmark sum (all variants, seconds)", f"{sum(combined_time.values()):.2f}"],
          ["Combined size (MB)", f"{sum(combined_mb.values()):.2f}"]],
     ))
 
