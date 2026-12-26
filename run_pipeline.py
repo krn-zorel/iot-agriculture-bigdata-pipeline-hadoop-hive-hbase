@@ -38,6 +38,7 @@ def preflight(cluster):
              ("HDFS write", lambda: cluster.dfs("-mkdir", "-p", cluster.uri(cluster.base))),
              ("streaming jar", cluster.streaming_jar),
              ("HBase", lambda: cluster.hbase_shell(ping_rb)),
+             ("HBase MapReduce jar", cluster.hbase_extra_jars),
              ("Hive", lambda: cluster.hive_file(ping_hql))]
     good = True
     for name, test in tests:

@@ -2,6 +2,7 @@
 import configparser
 import glob
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -13,6 +14,12 @@ ROOT = Path(__file__).resolve().parent.parent
 
 class CommandError(RuntimeError):
     pass
+
+
+# On Windows, hive.cmd and hbase.cmd often exit with code 0 even when the job failed,
+# so the output is checked as well as the exit code.
+FAILURE_PATTERNS = [re.compile(p, re.M) for p in (
+    r"^FAILED:.*$", r".*Job \S+ failed with state.*$", r"^Job failed as tasks failed.*$")]
 
 
 def quote(arg):
@@ -64,11 +71,40 @@ class Cluster:
             with open(self.log_file, "a", encoding="utf-8") as log:
                 log.write("\n$ %s %s\n%s[exit %d, %.2fs]\n"
                           % (tool, " ".join(argv[1:]), output, proc.returncode, seconds))
-        if check and proc.returncode != 0:
+        problem = self.failure_in(output)
+        if check and (proc.returncode != 0 or problem):
             tail = "".join(lines[-15:])
-            raise CommandError("%s %s failed (exit %d). Last output:\n%s\nFull log: %s"
-                               % (tool, " ".join(argv[1:3]), proc.returncode, tail, self.log_file))
+            raise CommandError("%s %s failed (exit %d%s). Last output:\n%s\nFull log: %s"
+                               % (tool, " ".join(argv[1:3]), proc.returncode,
+                                  ", " + problem if problem else "", tail, self.log_file))
         return proc.returncode, output, seconds
+
+    @staticmethod
+    def failure_in(output):
+        """First line of the output that reports a failed Hive statement or MapReduce job."""
+        for pattern in FAILURE_PATTERNS:
+            found = pattern.search(output)
+            if found:
+                return found.group(0).strip()[:200]
+        return None
+
+    def hbase_extra_jars(self):
+        """Jars that HBase MapReduce tasks need but Hadoop 3 does not provide (commons-lang 2)."""
+        configured = self.cfg["paths"].get("hbase_extra_jars", "").strip()
+        if configured:
+            return [Path(j.strip()).resolve().as_uri() for j in configured.split(",") if j.strip()]
+        homes = []
+        if os.environ.get("HBASE_HOME"):
+            homes.append(Path(os.environ["HBASE_HOME"]))
+        exe = shutil.which(self.cfg["commands"]["hbase"])
+        if exe:
+            homes.append(Path(exe).resolve().parent.parent)
+        for home in homes:
+            hits = sorted(glob.glob(str(home / "lib" / "commons-lang-2*.jar")))
+            if hits:
+                return [Path(hits[0]).resolve().as_uri()]
+        raise CommandError("commons-lang-2.x jar not found under HBASE_HOME/lib. "
+                           "Set [paths] hbase_extra_jars in config.ini to its full path.")
 
     # ---------- HDFS ----------
     @property

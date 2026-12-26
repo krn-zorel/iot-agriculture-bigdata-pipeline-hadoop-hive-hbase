@@ -164,7 +164,7 @@ def run_size(cluster, rows, results, run_id, repeats, skip):
         if works:
             sources.append("hbase")
         else:
-            step("Hive cannot read HBase on this setup, skipping that variant: " + reason)
+            # step("Hive cannot read HBase on this setup, skipping that variant: " + reason)
             metrics.add("hive_query", "hbase", status="unsupported", note=reason)
 
     warehouse = cluster.size(clean_dir)

@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+from agri.cluster import Cluster                      # noqa: E402
 from agri.generate import generate                      # noqa: E402
 from agri.pipeline import _location, same_results       # noqa: E402
 
@@ -41,6 +42,12 @@ class PipelineLogic(unittest.TestCase):
         line = "k\tZ01\tS1\t2026-01-01 00:00:00\t%s\t20\t%s\t50\t6.5\t0\n"
         mapped = stream("agg_mapper.py", line % (10, 30) + line % (20, 34))
         self.assertEqual(stream("agg_reducer.py", mapped).strip(), "Z01,2026-01-01,2,15.000,32.000")
+
+    def test_failures_hidden_by_exit_code_zero_are_detected(self):
+        cluster = Cluster(ROOT / "config.ini")
+        self.assertIsNone(cluster.failure_in("Ended Job = job_1\nOK\nTime taken: 5 seconds\n"))
+        self.assertIn("FAILED: SemanticException", cluster.failure_in("x\nFAILED: SemanticException [Error 10001]\n"))
+        self.assertTrue(cluster.failure_in("INFO mapreduce.Job: Job job_1798_0006 failed with state FAILED due to"))
 
     def test_result_comparison(self):
         self.assertTrue(same_results([["a", "1.000"], ["b", "2"]], [["b", "2"], ["a", "1.001"]]))

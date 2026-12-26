@@ -10,6 +10,16 @@ set hive.compute.query.using.stats=false;
 set hive.fetch.task.conversion=none;
 set hive.auto.convert.join=false;
 """
+
+BUILD_SETTINGS = SETTINGS + """set mapreduce.map.memory.mb=3072;
+set mapreduce.map.java.opts=-Xmx2456m;
+set mapreduce.reduce.memory.mb=3072;
+set mapreduce.reduce.java.opts=-Xmx2456m;
+set hive.exec.max.dynamic.partitions=2000;
+set hive.exec.max.dynamic.partitions.pernode=1000;
+set hive.exec.max.created.files=100000;
+"""
+
 QUERY_NAMES = ["q1_alerts", "q2_daily_zone", "q3_volatile", "q4_irrigation",
                "q5_last_day", "q6_faulty"]
 
@@ -47,7 +57,7 @@ def run_timed(cluster, script_path, labels):
 
 def build_tables(cluster, work, n, raw_dir, clean_dir):
     script = work / "hive_tables.hql"
-    script.write_text(SETTINGS + render("01_tables.hql", n=n, raw_dir=cluster.uri(raw_dir),
+    script.write_text(BUILD_SETTINGS + render("01_tables.hql", n=n, raw_dir=cluster.uri(raw_dir),
                                         clean_dir=cluster.uri(clean_dir)), encoding="utf-8")
     return run_timed(cluster, script, ["external_tables", "build_orc", "build_orc_partitioned"])
 
@@ -57,10 +67,11 @@ def try_hbase_table(cluster, work, n, hbase_table):
     script = work / "hive_hbase.hql"
     script.write_text(render("02_hbase_table.hql", n=n, hbase_table=hbase_table), encoding="utf-8")
     code, out, _ = cluster.hive_file(script, check=False)
-    if code == 0:
+    if code == 0 and not cluster.failure_in(out):
         return True, ""
     wanted = ("FAILED", "Error", "Exception")
-    reason = next((l.strip() for l in out.splitlines() if any(w in l for w in wanted)), "see log")
+    reason = cluster.failure_in(out) or next(
+        (l.strip() for l in out.splitlines() if any(w in l for w in wanted)), "see log")
     return False, reason[:200]
 
 

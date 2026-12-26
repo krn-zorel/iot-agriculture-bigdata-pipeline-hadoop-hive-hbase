@@ -1,6 +1,8 @@
 """Creates, loads and queries the HBase table using only tools shipped with HBase."""
 import random
 import re
+
+from .cluster import CommandError
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -53,7 +55,9 @@ def import_tsv(cluster, work, table, source, hfile_dir=None):
         props["importtsv.bulk.output"] = cluster.uri(hfile_dir)
     conf = work / ("import_bulk.xml" if hfile_dir else "import_put.xml")
     write_conf(conf, props)
-    seconds = cluster.run("hbase", [IMPORT, "-conf", conf.as_posix(), table, cluster.uri(source)])[2]
+    libjars = ",".join(cluster.hbase_extra_jars())
+    seconds = cluster.run("hbase", [IMPORT, "-conf", conf.as_posix(), "-libjars", libjars,
+                                    table, cluster.uri(source)])[2]
     if hfile_dir:
         seconds += cluster.run("hbase", [COMPLETE, "-conf", conf.as_posix(),
                                          cluster.uri(hfile_dir), table])[2]
@@ -61,9 +65,12 @@ def import_tsv(cluster, work, table, source, hfile_dir=None):
 
 
 def row_count(cluster, table):
-    out = cluster.run("hbase", [COUNTER, table])[1]
+    out = cluster.run("hbase", [COUNTER, "-libjars", ",".join(cluster.hbase_extra_jars()), table])[1]
     found = re.findall(r"ROWS=(\d+)", out)
-    return int(found[-1]) if found else None
+    if not found:
+        raise CommandError("RowCounter finished but printed no ROWS= line for table %s. See %s"
+                           % (table, cluster.log_file))
+    return int(found[-1])
 
 
 def sample_records(clean_file, limit, seed):

@@ -8,8 +8,9 @@ Target: Windows, Hadoop 3.2.4, HBase 1.4.9, Hive 3.1.3.
 ## What has and has not been tested
 - Tested: the Python code, both MapReduce scripts, and the Hive SQL (run on Spark's HiveQL
   engine), end to end up to 100,000 rows, with stand-ins for `hdfs`, `hadoop` and `hbase`.
-- **Not tested: a real Hadoop, HBase 1.4.9 or Hive 3.1.3 installation, or Windows.**
-  Do the steps below in order; step 4 and step 5 are where a setup problem would show.
+- A first run on a real Windows install confirmed steps 1 to 4 and the Hive queries. It also exposed
+  two problems, now fixed but **not yet re-run on a real install**: HBase MapReduce jobs lacked
+  commons-lang, and hive/hbase can exit with code 0 after failing (the script now reads the output).
 
 ## 1. Pipeline
 
@@ -122,7 +123,8 @@ Always read the end of `results/<rows>/commands.log` first.
 
 | Symptom | Fix |
 |---|---|
-| `Hive cannot read HBase ... skipping` | Expected to be possible: Hive 3.1.3 is built against HBase 2.x. The rest still runs. Say so in your report; getting it working needs HBase 2.x or a rebuilt `hive-hbase-handler` |
+| `Hive cannot read HBase ... skipping`, log shows `NoSuchColumnFamilyException: Column family table does not exist in region hbase:meta` | Confirmed incompatibility: Hive 3.1.3's HBase client is for HBase 2.x and cannot talk to HBase 1.4.9. The rest still runs. Say so in your report. Fixing it needs HBase 2.x (2.5.x supports Hadoop 3.2.3+) |
+| `ClassNotFoundException: org.apache.commons.lang.ArrayUtils` in HBase jobs | Hadoop 3 does not ship commons-lang 2. The pipeline passes it from `HBASE_HOME/lib`; if not found, set `hbase_extra_jars` in `config.ini`. A different missing class can be added to the same list |
 | Hive: metastore or `SessionHiveMetaStoreClient` error | Set `hive_workdir` |
 | Streaming: `Cannot run program` | Set `task_python` to a full path without spaces |
 | MapReduce stuck at `ACCEPTED` | Not enough YARN memory, or NodeManager is not running |

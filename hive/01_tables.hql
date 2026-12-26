@@ -36,5 +36,6 @@ STORED AS ORC;
 INSERT OVERWRITE TABLE part_${n} PARTITION (ds)
 SELECT rowkey, farm_zone, sensor_id, ts, soil_moisture, soil_temp, air_temp,
        humidity, ph_level, rainfall_mm, substr(ts, 1, 10) AS ds
-FROM text_${n};
+FROM orc_${n}
+DISTRIBUTE BY ds;
 set agri.mark.build_orc_partitioned;
