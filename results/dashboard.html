@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>IoT Agriculture Big Data Pipeline — Dark Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<style>
+  :root {
+    --bg: #090b10; --card: #111622; --card2: #0d121d; --ink: #e6edf7; --muted: #94a3b8;
+    --border: #232c40; --blue: #1d4ed8; --red: #991b1b; --pink: #9d174d; --purple: #5b21b6;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 28px 20px 64px; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+  header h1 { margin: 0; font-size: 1.75rem; letter-spacing: -0.02em; }
+  header p { margin: 4px 0 0; color: var(--muted); font-size: 0.92rem; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-bottom: 22px; }
+  .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+  .kpi .label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .kpi .val { font-size: 1.55rem; font-weight: 700; margin: 6px 0 2px; }
+  .kpi .sub { font-size: 0.8rem; color: var(--muted); }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(480px, 1fr)); gap: 16px; margin-bottom: 18px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 18px; }
+  .grid-2 .card { margin-bottom: 0; }
+  .card h2 { margin: 0 0 4px; font-size: 1.05rem; }
+  .card .hint { margin: 0 0 12px; font-size: 0.82rem; color: var(--muted); }
+  .subhead { margin: 16px 0 8px; font-size: 0.9rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  .chart-box { position: relative; height: 290px; background: var(--card2); border-radius: 8px; padding: 8px; }
+  .chart-box.tall { height: 350px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; font-size: 0.76rem; text-transform: uppercase; }
+  .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.74rem; font-weight: 600; }
+  .badge-red { background: rgba(153,27,27,.35); color: #fecaca; border: 1px solid #991b1b; }
+  .badge-blue { background: rgba(29,78,216,.35); color: #bfdbfe; border: 1px solid #1d4ed8; }
+  .badge-purple { background: rgba(91,33,182,.35); color: #ddd6fe; border: 1px solid #5b21b6; }
+  .chip { display: inline-block; margin: 3px 4px 0 0; padding: 3px 8px; background: var(--card2); border: 1px solid var(--border); border-radius: 6px; font-size: 0.8rem; }
+  code { background: var(--card2); padding: 2px 6px; border-radius: 4px; color: #f9a8d4; }
+  .totals-banner { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 8px; }
+  .total-box { background: linear-gradient(135deg, rgba(91,33,182,.25), rgba(157,23,77,.25)); border: 1px solid var(--purple); border-radius: 12px; padding: 18px 20px; }
+  .total-box .big { font-size: 1.9rem; font-weight: 800; color: #f5d0fe; }
+  footer { margin-top: 26px; color: var(--muted); font-size: 0.82rem; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>IoT Agriculture Big Data Pipeline</h1>
+      <p>Windows-11-10.0.26300-SP0 · 16 CPUs · Sizes: 5k, 10k, 100k, 500k</p>
+    </div>
+    <span class="badge badge-purple">4/4 Suites Passing</span>
+  </header>
+
+  <section class="kpis">
+    <div class="kpi"><div class="label">Irrigate Now</div><div class="val" style="color:#f87171">Z03</div><div class="sub">93 heat/drought alerts</div></div>
+    <div class="kpi"><div class="label">Faulty Sensors</div><div class="val" style="color:#f472b6">20</div><div class="sub">Flagged for repair</div></div>
+    <!--
+    <div class="kpi"><div class="label">Combined Time (All Sizes)</div><div class="val" style="color:#93c5fd">5,558.85s</div><div class="sub">Medians across 5k, 10k, 100k, 500k</div></div>
+    -->
+    <div class="kpi"><div class="label">Sequential Time (No Queries)</div><div class="val" style="color:#93c5fd">1,568.63s</div><div class="sub">Benchmark sum (all variants): 5,558.85s</div></div>
+    <div class="kpi"><div class="label">Combined Storage (All Sizes)</div><div class="val" style="color:#c4b5fd">425.70 MB</div><div class="sub">One replica across all formats</div></div>
+  </section>
+
+  <section class="grid-2">
+    <div class="card"><h2>Soil Moisture by Zone (500k)</h2><p class="hint">Dark red = below 20% irrigation threshold.</p><div class="chart-box"><canvas id="zoneChart"></canvas></div></div>
+    <div class="card"><h2>Dataset Impact: Combined Time &amp; Size</h2><p class="hint">How each dataset size scales across all measured stages.</p><div class="chart-box"><canvas id="impactChart"></canvas></div></div>
+  </section>
+
+  <section class="grid-2">
+    <div class="card"><h2>HBase Lookup Latency (Log)</h2><p class="hint">Point gets stay flat; full scans scale linearly.</p><div class="chart-box"><canvas id="lookupChart"></canvas></div></div>
+    <div class="card"><h2>HBase Loading Throughput (Log)</h2><p class="hint">ImportTsv Put, Bulk HFile, and Shell.</p><div class="chart-box"><canvas id="hbaseTputChart"></canvas></div></div>
+  </section>
+
+  <section class="grid-2">
+    <div class="card"><h2>Daily Averages: MR vs Python (Log)</h2><p class="hint">Fixed JVM/YARN overhead vs single-process Python.</p><div class="chart-box"><canvas id="aggTimeChart"></canvas></div></div>
+    <div class="card"><h2>Storage Footprint — 500k (MB)</h2><p class="hint">CSV, TSV, ORC, Partitioned ORC, and HBase.</p><div class="chart-box"><canvas id="storageChart"></canvas></div></div>
+  </section>
+
+  <div class="card"><h2>Hive Queries — 500k (seconds)</h2><p class="hint">Text vs ORC vs Partitioned ORC.</p><div class="chart-box tall"><canvas id="hiveChart"></canvas></div></div>
+
+  <div class="card">
+    <h2>Dataset Comparison &amp; Scaling Impact</h2>
+    <!--
+    <table><thead><tr><th>Dataset</th><th>Data Growth</th><th>Combined Time</th><th>Time Impact</th><th>Combined Size</th><th>Size Impact</th></tr></thead><tbody><tr><td><strong>5k</strong></td><td>1.0x</td><td>373.57s (1.00x)</td><td>1387.16s (1.00x, +0.0%)</td><td>3.50 MB</td><td>1.00x (+0.0%)</td></tr>
+<tr><td><strong>10k</strong></td><td>2.0x</td><td>382.42s (1.02x)</td><td>1365.34s (0.98x, -1.6%)</td><td>6.94 MB</td><td>1.98x (+98.3%)</td></tr>
+<tr><td><strong>100k</strong></td><td>20.0x</td><td>386.22s (1.03x)</td><td>1394.33s (1.01x, +0.5%)</td><td>68.69 MB</td><td>19.63x (+1862.6%)</td></tr>
+<tr><td><strong>500k</strong></td><td>100.0x</td><td>426.42s (1.14x)</td><td>1412.02s (1.02x, +1.8%)</td><td>346.57 MB</td><td>99.02x (+9802.0%)</td></tr></tbody></table>
+    -->
+    <table><thead><tr><th>Dataset</th><th>Data Growth</th><th>Sequential Time</th><th>Benchmark Sum</th><th>Combined Size</th><th>Size Impact</th></tr></thead><tbody><tr><td><strong>5k</strong></td><td>1.0x</td><td>373.57s (1.00x)</td><td>1387.16s (1.00x, +0.0%)</td><td>3.50 MB</td><td>1.00x (+0.0%)</td></tr>
+<tr><td><strong>10k</strong></td><td>2.0x</td><td>382.42s (1.02x)</td><td>1365.34s (0.98x, -1.6%)</td><td>6.94 MB</td><td>1.98x (+98.3%)</td></tr>
+<tr><td><strong>100k</strong></td><td>20.0x</td><td>386.22s (1.03x)</td><td>1394.33s (1.01x, +0.5%)</td><td>68.69 MB</td><td>19.63x (+1862.6%)</td></tr>
+<tr><td><strong>500k</strong></td><td>100.0x</td><td>426.42s (1.14x)</td><td>1412.02s (1.02x, +1.8%)</td><td>346.57 MB</td><td>99.02x (+9802.0%)</td></tr></tbody></table>
+  </div>
+
+  <div class='card'><h2>HDFS Ingestion — Time &amp; Throughput</h2><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>hdfs_put</code></td><td>3.68s</td><td>3.62s</td><td>3.65s</td><td>3.96s</td></tr></tbody></table><h3 class='subhead'>Throughput (records/sec)</h3><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>hdfs_put</code></td><td>1357/s</td><td>2766/s</td><td>27424/s</td><td>126298/s</td></tr></tbody></table></div><div class='card'><h2>MapReduce Cleaning — Time &amp; Throughput</h2><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>mapreduce_clean</code></td><td>39.36s</td><td>42.79s</td><td>40.72s</td><td>53.69s</td></tr></tbody></table><h3 class='subhead'>Throughput (records/sec)</h3><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>mapreduce_clean</code></td><td>122/s</td><td>225/s</td><td>2358/s</td><td>8941/s</td></tr></tbody></table></div><div class='card'><h2>HBase Loading — Time &amp; Throughput</h2><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>importtsv_put</code></td><td>69.23s</td><td>70.70s</td><td>72.19s</td><td>81.46s</td></tr><tr><td><code>bulk_hfile</code></td><td>111.52s</td><td>111.38s</td><td>114.55s</td><td>121.51s</td></tr><tr><td><code>shell_row_by_row</code></td><td>10.68s</td><td>11.62s</td><td>10.76s</td><td>10.85s</td></tr></tbody></table><h3 class='subhead'>Throughput (records/sec)</h3><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>importtsv_put</code></td><td>69/s</td><td>136/s</td><td>1330/s</td><td>5894/s</td></tr><tr><td><code>bulk_hfile</code></td><td>43/s</td><td>86/s</td><td>838/s</td><td>3951/s</td></tr><tr><td><code>shell_row_by_row</code></td><td>47/s</td><td>43/s</td><td>46/s</td><td>46/s</td></tr></tbody></table></div><div class='card'><h2>Daily Averages — Time &amp; Throughput</h2><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>mapreduce</code></td><td>46.46s</td><td>47.52s</td><td>47.50s</td><td>49.35s</td></tr><tr><td><code>plain_python</code></td><td>0.01s</td><td>0.02s</td><td>0.14s</td><td>0.80s</td></tr></tbody></table><h3 class='subhead'>Throughput (records/sec)</h3><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>mapreduce</code></td><td>103/s</td><td>202/s</td><td>2021/s</td><td>9728/s</td></tr><tr><td><code>plain_python</code></td><td>648678/s</td><td>607332/s</td><td>663809/s</td><td>603006/s</td></tr></tbody></table></div><div class='card'><h2>Hive Table Builds — Time &amp; Throughput</h2><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>external_tables</code></td><td>2.23s</td><td>0.78s</td><td>0.53s</td><td>1.00s</td></tr><tr><td><code>build_orc</code></td><td>39.13s</td><td>41.01s</td><td>39.93s</td><td>42.98s</td></tr><tr><td><code>build_orc_partitioned</code></td><td>51.24s</td><td>52.93s</td><td>56.08s</td><td>59.84s</td></tr></tbody></table><h3 class='subhead'>Throughput (records/sec)</h3><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>external_tables</code></td><td>2156/s</td><td>12322/s</td><td>179802/s</td><td>481253/s</td></tr><tr><td><code>build_orc</code></td><td>123/s</td><td>234/s</td><td>2405/s</td><td>11169/s</td></tr><tr><td><code>build_orc_partitioned</code></td><td>94/s</td><td>182/s</td><td>1712/s</td><td>8022/s</td></tr></tbody></table></div><div class='card'><h2>HBase Lookups (seconds)</h2><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>point_get</code></td><td>0.0045s</td><td>0.0043s</td><td>0.0045s</td><td>0.0042s</td></tr><tr><td><code>latest_10_by_prefix</code></td><td>0.0171s</td><td>0.0155s</td><td>0.0170s</td><td>0.0175s</td></tr><tr><td><code>full_scan_filter</code></td><td>0.0166s</td><td>0.0446s</td><td>0.2853s</td><td>1.7454s</td></tr></tbody></table></div><div class='card'><h2>Hive Queries (seconds)</h2><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>q1_alerts:text</code></td><td>51.75s</td><td>51.78s</td><td>59.66s</td><td>52.82s</td></tr><tr><td><code>q2_daily_zone:text</code></td><td>54.97s</td><td>52.11s</td><td>59.20s</td><td>51.64s</td></tr><tr><td><code>q3_volatile:text</code></td><td>113.68s</td><td>102.33s</td><td>113.36s</td><td>103.44s</td></tr><tr><td><code>q4_irrigation:text</code></td><td>57.95s</td><td>51.98s</td><td>52.66s</td><td>51.61s</td></tr><tr><td><code>q5_last_day:text</code></td><td>59.97s</td><td>53.00s</td><td>53.05s</td><td>53.64s</td></tr><tr><td><code>q6_faulty:text</code></td><td>57.93s</td><td>51.59s</td><td>51.46s</td><td>52.51s</td></tr><tr><td><code>q1_alerts:orc</code></td><td>54.09s</td><td>52.40s</td><td>52.35s</td><td>52.58s</td></tr><tr><td><code>q2_daily_zone:orc</code></td><td>51.44s</td><td>51.58s</td><td>50.81s</td><td>50.24s</td></tr><tr><td><code>q3_volatile:orc</code></td><td>100.81s</td><td>101.72s</td><td>101.50s</td><td>101.72s</td></tr><tr><td><code>q4_irrigation:orc</code></td><td>51.83s</td><td>51.54s</td><td>52.34s</td><td>51.44s</td></tr><tr><td><code>q5_last_day:orc</code></td><td>52.46s</td><td>52.51s</td><td>51.47s</td><td>52.44s</td></tr><tr><td><code>q1_alerts:part</code></td><td>51.65s</td><td>53.67s</td><td>53.77s</td><td>52.71s</td></tr><tr><td><code>q2_daily_zone:part</code></td><td>51.57s</td><td>50.98s</td><td>51.53s</td><td>52.58s</td></tr><tr><td><code>q3_volatile:part</code></td><td>101.69s</td><td>102.66s</td><td>101.90s</td><td>101.05s</td></tr><tr><td><code>q4_irrigation:part</code></td><td>51.24s</td><td>50.97s</td><td>52.03s</td><td>53.60s</td></tr><tr><td><code>q5_last_day:part</code></td><td>50.56s</td><td>52.11s</td><td>51.02s</td><td>51.59s</td></tr></tbody></table></div><div class='card'><h2>Storage Footprint (MB &amp; Bytes, One Replica)</h2><table><thead><tr><th>Variant</th><th>5k</th><th>10k</th><th>100k</th><th>500k</th></tr></thead><tbody><tr><td><code>csv_raw</code></td><td>0.32 MB (315,469)</td><td>0.63 MB (630,859)</td><td>6.31 MB (6,307,771)</td><td>31.54 MB (31,539,015)</td></tr><tr><td><code>tsv_clean</code></td><td>0.40 MB (403,864)</td><td>0.81 MB (807,054)</td><td>8.07 MB (8,065,054)</td><td>40.33 MB (40,325,802)</td></tr><tr><td><code>orc</code></td><td>0.08 MB (77,674)</td><td>0.15 MB (151,405)</td><td>1.47 MB (1,472,348)</td><td>7.46 MB (7,457,294)</td></tr><tr><td><code>orc_partitioned</code></td><td>0.08 MB (80,247)</td><td>0.16 MB (157,819)</td><td>1.50 MB (1,503,345)</td><td>7.47 MB (7,471,960)</td></tr><tr><td><code>hbase</code></td><td>2.62 MB (2,622,413)</td><td>5.19 MB (5,190,723)</td><td>51.34 MB (51,344,323)</td><td>259.77 MB (259,772,902)</td></tr></tbody></table></div>
+
+  <section class="grid-2">
+    <div class="card"><h2>Zone Decisions (500k)</h2><table><thead><tr><th>Zone</th><th>Moisture</th><th>Dry %</th><th>Rain</th><th>Action</th></tr></thead><tbody><tr><td><strong>Z01</strong></td><td>34.13%</td><td>0.0%</td><td>0.1225</td><td><span class='badge badge-blue'>NO ACTION</span></td></tr>
+<tr><td><strong>Z02</strong></td><td>34.21%</td><td>0.0%</td><td>0.1247</td><td><span class='badge badge-blue'>NO ACTION</span></td></tr>
+<tr><td><strong>Z03</strong></td><td>15.86%</td><td>94.72%</td><td>0.0</td><td><span class='badge badge-red'>IRRIGATE NOW</span></td></tr>
+<tr><td><strong>Z04</strong></td><td>34.11%</td><td>0.0%</td><td>0.1228</td><td><span class='badge badge-blue'>NO ACTION</span></td></tr>
+<tr><td><strong>Z05</strong></td><td>33.87%</td><td>0.0%</td><td>0.1236</td><td><span class='badge badge-blue'>NO ACTION</span></td></tr></tbody></table></div>
+    <div class="card"><h2>Scaling Ratios &amp; Checks</h2><table><thead><tr><th>Step</th><th>Data Grew</th><th>Time Grew</th></tr></thead><tbody><tr><td><code>hdfs_put</code></td><td>100x</td><td>1.1x</td></tr>
+<tr><td><code>mapreduce_clean</code></td><td>100x</td><td>1.4x</td></tr>
+<tr><td><code>importtsv_put</code></td><td>100x</td><td>1.2x</td></tr>
+<tr><td><code>bulk_hfile</code></td><td>100x</td><td>1.1x</td></tr>
+<tr><td><code>mapreduce</code></td><td>100x</td><td>1.1x</td></tr>
+<tr><td><code>plain_python</code></td><td>100x</td><td>107.4x</td></tr></tbody></table><br/><table><thead><tr><th>Rows</th><th>Passed</th><th>Failed</th></tr></thead><tbody><tr><td>5k</td><td><span class='badge badge-purple'>18/18</span></td><td>-</td></tr>
+<tr><td>10k</td><td><span class='badge badge-purple'>18/18</span></td><td>-</td></tr>
+<tr><td>100k</td><td><span class='badge badge-purple'>18/18</span></td><td>-</td></tr>
+<tr><td>500k</td><td><span class='badge badge-purple'>18/18</span></td><td>-</td></tr></tbody></table></div>
+  </section>
+
+  <div class="card"><h2>Faulty Sensors (20)</h2><div><span class='chip'>S0012 (Z03)</span> <span class='chip'>S0015 (Z01)</span> <span class='chip'>S0016 (Z02)</span> <span class='chip'>S0044 (Z05)</span> <span class='chip'>S0047 (Z03)</span> <span class='chip'>S0052 (Z03)</span> <span class='chip'>S0057 (Z03)</span> <span class='chip'>S0071 (Z02)</span> <span class='chip'>S0111 (Z02)</span> <span class='chip'>S0114 (Z05)</span> <span class='chip'>S0125 (Z01)</span> <span class='chip'>S0140 (Z01)</span> <span class='chip'>S0216 (Z02)</span> <span class='chip'>S0279 (Z05)</span> <span class='chip'>S0302 (Z03)</span> <span class='chip'>S0327 (Z03)</span> <span class='chip'>S0346 (Z02)</span> <span class='chip'>S0377 (Z03)</span> <span class='chip'>S0379 (Z05)</span> <span class='chip'>S0456 (Z02)</span></div></div>
+
+  <div class="card">
+    <h2>Final Combined Totals (All Datasets Combined)</h2>
+    <!--
+    <div class="totals-banner">
+      <div class="total-box"><div class="label">Combined Time</div><div class="big">5,558.85 seconds</div><div class="sub">Sum of dataset medians (excludes plain_python baseline)</div></div>
+      <div class="total-box"><div class="label">Combined Size</div><div class="big">425.70 MB</div><div class="sub">Sum of storage variants across 5k, 10k, 100k, 500k</div></div>
+    </div>
+    -->
+<div class="totals-banner">
+  <div class="total-box"><div class="label">Sequential Time (Excl. Queries)</div><div class="big">1,568.63 seconds</div><div class="sub">Ingest, clean, HBase load, MR daily, Hive builds, lookups</div></div>
+  <div class="total-box"><div class="label">Benchmark Sum (All Variants)</div><div class="big">5,558.85 seconds</div><div class="sub">Includes all Hive query variants across 5k, 10k, 100k, 500k</div></div>
+  <div class="total-box"><div class="label">Combined Size</div><div class="big">425.70 MB</div><div class="sub">Sum of storage variants across 5k, 10k, 100k, 500k</div></div>
+</div>
+  </div>
+
+  <footer>Generated by <code>visualize.py</code> · Dark-mode report &amp; dashboard.</footer>
+</div>
+
+<script>
+const D = {"sizes": ["5k", "10k", "100k", "500k"], "sequential_time": [373.57, 382.42, 386.22, 426.42], "combined_time": [1387.16, 1365.34, 1394.33, 1412.02], "combined_mb": [3.5, 6.94, 68.69, 346.57], "stage_breakdown": {"ingest": [3.68, 3.62, 3.65, 3.96], "process": [39.36, 42.79, 40.72, 53.69], "hbase_load": [191.43, 193.7, 197.5, 213.82], "aggregate": [46.46, 47.52, 47.5, 49.35], "hive_build": [92.6, 94.72, 96.54, 103.82], "hive_query": [1013.59, 982.92, 1008.11, 985.6], "lookup": [0.04, 0.06, 0.31, 1.77]}, "ingest_time": {"hdfs_put": [3.684639, 3.615843, 3.646383, 3.958886]}, "ingest_tput": {"hdfs_put": [1357.0, 2765.6, 27424.4, 126298.2]}, "process_time": {"mapreduce_clean": [39.360581, 42.790214, 40.722842, 53.694694]}, "process_tput": {"mapreduce_clean": [122.2, 224.5, 2357.8, 8940.9]}, "hbase_time": {"importtsv_put": [69.230583, 70.69651, 72.192452, 81.45659], "bulk_hfile": [111.516368, 111.383219, 114.546693, 121.514938]}, "hbase_tput": {"importtsv_put": [69.4, 135.9, 1330.0, 5893.7], "bulk_hfile": [43.1, 86.3, 838.2, 3950.8], "shell_row_by_row": [46.8, 43.0, 46.5, 46.1]}, "agg_time": {"mapreduce": [46.45963, 47.521859, 47.501064, 49.35127], "plain_python": [0.007412, 0.01582, 0.144644, 0.796145]}, "agg_tput": {"mapreduce": [103.5, 202.2, 2021.3, 9727.8], "plain_python": [648677.8, 607332.5, 663809.1, 603005.7]}, "lookup_time": {"point_get": [0.004472, 0.004306, 0.00453, 0.004162], "latest_10_by_prefix": [0.017107, 0.015475, 0.017024, 0.017503], "full_scan_filter": [0.016585, 0.044597, 0.285293, 1.745444]}, "storage_mb": {"csv_raw": [0.315, 0.631, 6.308, 31.539], "tsv_clean": [0.404, 0.807, 8.065, 40.326], "orc": [0.078, 0.151, 1.472, 7.457], "orc_partitioned": [0.08, 0.158, 1.503, 7.472], "hbase": [2.622, 5.191, 51.344, 259.773]}, "hive_build_time": {"external_tables": [2.230348, 0.779718, 0.53401, 0.997563], "build_orc": [39.131862, 41.011553, 39.925548, 42.984114], "build_orc_partitioned": [51.237273, 52.931199, 56.080917, 59.842268]}, "hive_queries": {"q1_alerts:text": [51.751289, 51.778925, 59.661677, 52.822309], "q2_daily_zone:text": [54.968003, 52.109433, 59.201793, 51.640483], "q3_volatile:text": [113.683178, 102.333026, 113.361699, 103.444988], "q4_irrigation:text": [57.954569, 51.98329, 52.664954, 51.608731], "q5_last_day:text": [59.969356, 52.998706, 53.04707, 53.638861], "q6_faulty:text": [57.932962, 51.585988, 51.455937, 52.507869], "q1_alerts:orc": [54.087705, 52.395551, 52.348016, 52.577123], "q2_daily_zone:orc": [51.435999, 51.582354, 50.811992, 50.237008], "q3_volatile:orc": [100.813901, 101.721918, 101.498683, 101.717284], "q4_irrigation:orc": [51.830038, 51.535738, 52.338245, 51.435584], "q5_last_day:orc": [52.460123, 52.505756, 51.47227, 52.439192], "q1_alerts:part": [51.646441, 53.666717, 53.774172, 52.70916], "q2_daily_zone:part": [51.574099, 50.982369, 51.531611, 52.579076], "q3_volatile:part": [101.687408, 102.66068, 101.897854, 101.047275], "q4_irrigation:part": [51.236476, 50.967806, 52.025142, 53.601751], "q5_last_day:part": [50.556801, 52.114347, 51.018037, 51.593704]}, "zones": [{"zone": "Z01", "moisture": 34.13, "dry_pct": 0.0, "rain": 0.1225, "action": "NO ACTION"}, {"zone": "Z02", "moisture": 34.21, "dry_pct": 0.0, "rain": 0.1247, "action": "NO ACTION"}, {"zone": "Z03", "moisture": 15.86, "dry_pct": 94.72, "rain": 0.0, "action": "IRRIGATE NOW"}, {"zone": "Z04", "moisture": 34.11, "dry_pct": 0.0, "rain": 0.1228, "action": "NO ACTION"}, {"zone": "Z05", "moisture": 33.87, "dry_pct": 0.0, "rain": 0.1236, "action": "NO ACTION"}]};
+const C = ['#1d4ed8', '#991b1b', '#9d174d', '#5b21b6'];
+Chart.defaults.color = '#94a3b8';
+Chart.defaults.borderColor = '#232c40';
+
+function makeBar(id, labels, datasets, logY=false, yTitle='') {
+  new Chart(document.getElementById(id), {
+    type: 'bar',
+    data: { labels, datasets },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { position: 'top', labels: { color: '#e6edf7', boxWidth: 12 } } },
+      scales: {
+        y: { type: logY ? 'logarithmic' : 'linear', title: { display: !!yTitle, text: yTitle, color: '#94a3b8' }, grid: { color: '#232c40' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+}
+
+makeBar('zoneChart', D.zones.map(z => z.zone), [{
+  label: 'Avg Moisture (%)', data: D.zones.map(z => z.moisture),
+  backgroundColor: D.zones.map(z => z.moisture < 20 ? '#991b1b' : '#1d4ed8'), borderRadius: 5
+}], false, '%');
+
+/*
+makeBar('impactChart', D.sizes, [
+  { label: 'Combined Time (s)', data: D.combined_time, backgroundColor: '#1d4ed8', borderRadius: 5 },
+  { label: 'Combined Size (MB)', data: D.combined_mb, backgroundColor: '#9d174d', borderRadius: 5 }
+], false, 's / MB');
+*/
+new Chart(document.getElementById('impactChart'), {
+  type: 'bar',
+  data: {
+    labels: D.sizes,
+    datasets: [
+      { label: 'Sequential Time (s)', data: D.sequential_time, backgroundColor: '#1d4ed8', borderRadius: 5, yAxisID: 'yTime' },
+      { label: 'Combined Size (MB)', data: D.combined_mb, backgroundColor: '#9d174d', borderRadius: 5, yAxisID: 'ySize' }
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { position: 'top', labels: { color: '#e6edf7', boxWidth: 12 } } },
+    scales: {
+      yTime: { type: 'linear', position: 'left', title: { display: true, text: 'seconds', color: '#94a3b8' }, grid: { color: '#232c40' } },
+      ySize: { type: 'linear', position: 'right', title: { display: true, text: 'MB', color: '#f9a8d4' }, grid: { drawOnChartArea: false } },
+      x: { grid: { display: false } }
+    }
+  }
+});
+
+makeBar('lookupChart', D.sizes, Object.entries(D.lookup_time).map(([k, v], i) => ({ label: k, data: v, backgroundColor: C[i % C.length], borderRadius: 4 })), true, 'sec (log)');
+makeBar('hbaseTputChart', D.sizes, Object.entries(D.hbase_tput).map(([k, v], i) => ({ label: k, data: v, backgroundColor: C[i % C.length], borderRadius: 4 })), true, 'rows/s (log)');
+makeBar('aggTimeChart', D.sizes, Object.entries(D.agg_time).map(([k, v], i) => ({ label: k, data: v, backgroundColor: C[i % C.length], borderRadius: 4 })), true, 'sec (log)');
+
+const sKeys = ['csv_raw', 'tsv_clean', 'orc', 'orc_partitioned', 'hbase'].filter(k => D.storage_mb[k]);
+makeBar('storageChart', sKeys, [{
+  label: 'Size (MB)', data: sKeys.map(k => D.storage_mb[k][D.storage_mb[k].length - 1]),
+  backgroundColor: ['#1d4ed8', '#5b21b6', '#9d174d', '#7c3aed', '#991b1b'], borderRadius: 5
+}], false, 'MB');
+
+const qNames = ['q1_alerts', 'q2_daily_zone', 'q3_volatile', 'q4_irrigation', 'q5_last_day', 'q6_faulty'];
+makeBar('hiveChart', qNames, ['text', 'orc', 'part'].map((s, i) => ({
+  label: s, data: qNames.map(q => (D.hive_queries[`${q}:${s}`] || []).slice(-1)[0] ?? null),
+  backgroundColor: C[i % C.length], borderRadius: 4
+})), false, 'sec');
+</script>
+</body>
+</html>

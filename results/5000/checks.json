@@ -1,0 +1,92 @@
+[
+  {
+    "check": "cleaning",
+    "passed": true,
+    "detail": "4808 accepted, 4808 expected"
+  },
+  {
+    "check": "mapreduce_vs_python",
+    "passed": true,
+    "detail": "10 zone-day rows"
+  },
+  {
+    "check": "hbase_bulk_count",
+    "passed": true,
+    "detail": "4808 of 4808 rows"
+  },
+  {
+    "check": "hbase_count",
+    "passed": true,
+    "detail": "4808 of 4808 rows"
+  },
+  {
+    "check": "hive_timing_valid",
+    "passed": true,
+    "detail": "fastest query took 50.56s (near zero would mean Hive buffered its output)"
+  },
+  {
+    "check": "q1_alerts_orc_matches_text",
+    "passed": true,
+    "detail": "same answer from orc and text tables"
+  },
+  {
+    "check": "q2_daily_zone_orc_matches_text",
+    "passed": true,
+    "detail": "same answer from orc and text tables"
+  },
+  {
+    "check": "q3_volatile_orc_matches_text",
+    "passed": true,
+    "detail": "same answer from orc and text tables"
+  },
+  {
+    "check": "q4_irrigation_orc_matches_text",
+    "passed": true,
+    "detail": "same answer from orc and text tables"
+  },
+  {
+    "check": "q5_last_day_orc_matches_text",
+    "passed": true,
+    "detail": "same answer from orc and text tables"
+  },
+  {
+    "check": "q1_alerts_part_matches_text",
+    "passed": true,
+    "detail": "same answer from part and text tables"
+  },
+  {
+    "check": "q2_daily_zone_part_matches_text",
+    "passed": true,
+    "detail": "same answer from part and text tables"
+  },
+  {
+    "check": "q3_volatile_part_matches_text",
+    "passed": true,
+    "detail": "same answer from part and text tables"
+  },
+  {
+    "check": "q4_irrigation_part_matches_text",
+    "passed": true,
+    "detail": "same answer from part and text tables"
+  },
+  {
+    "check": "q5_last_day_part_matches_text",
+    "passed": true,
+    "detail": "same answer from part and text tables"
+  },
+  {
+    "check": "hive_vs_mapreduce",
+    "passed": true,
+    "detail": "Hive q2 equals the MapReduce job"
+  },
+  {
+    "check": "faulty_sensors_found",
+    "passed": true,
+    "detail": "2 found, 2 planted"
+  },
+  {
+    "check": "dry_zone_found",
+    "passed": true,
+    "detail": "driest zone Z03, planted Z03"
+  }
+]

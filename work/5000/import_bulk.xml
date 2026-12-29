@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<configuration>
+<property><name>fs.defaultFS</name><value>hdfs://localhost:9820</value></property>
+<property><name>importtsv.columns</name><value>HBASE_ROW_KEY,env:farm_zone,env:sensor_id,env:ts,soil:soil_moisture,soil:soil_temp,env:air_temp,env:humidity,soil:ph_level,env:rainfall_mm</value></property>
+<property><name>importtsv.bulk.output</name><value>hdfs://localhost:9820/agri/5000/hfiles</value></property>
+</configuration>

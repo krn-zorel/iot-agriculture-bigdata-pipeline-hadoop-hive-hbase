@@ -1,0 +1,6 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "cpus": 16,
+  "python": "3.12.5"
+}

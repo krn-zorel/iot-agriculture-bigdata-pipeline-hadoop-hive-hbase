@@ -1,0 +1,1 @@
+SHOW CREATE TABLE agri.part_500000;

@@ -1,0 +1,2427 @@
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/C:/hbasesetup/lib/slf4j-log4j12-1.7.10.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/C:/hadoopsetup/hadoop-3.2.4/share/hadoop/common/lib/slf4j-reload4j-1.7.35.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.Log4jLoggerFactory]
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=30.46
+ env:farm_zone timestamp=1798280778263, value=Z04
+ env:humidity timestamp=1798280778263, value=52.75
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0048
+ env:ts timestamp=1798280778263, value=2026-01-01 17:45:00
+ soil:ph_level timestamp=1798280778263, value=6.31
+ soil:soil_moisture timestamp=1798280778263, value=35.19
+ soil:soil_temp timestamp=1798280778263, value=25.99
+1 row(s) in 5.4180 seconds
+
+TIMING|point_get|5.4573089
+ROW  COLUMN+CELL
+ Z04#S0048#8232685299 column=env:air_temp, timestamp=1798280778263, value=20.74
+ Z04#S0048#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232685299 column=env:humidity, timestamp=1798280778263, value=80.81
+ Z04#S0048#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z04#S0048#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.41
+ Z04#S0048#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=32.02
+ Z04#S0048#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.26
+ Z04#S0048#8232686199 column=env:air_temp, timestamp=1798280778263, value=20.83
+ Z04#S0048#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232686199 column=env:humidity, timestamp=1798280778263, value=86.04
+ Z04#S0048#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=3.1
+ Z04#S0048#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z04#S0048#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z04#S0048#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=37.33
+ Z04#S0048#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=20.31
+ Z04#S0048#8232687099 column=env:air_temp, timestamp=1798280778263, value=21.43
+ Z04#S0048#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232687099 column=env:humidity, timestamp=1798280778263, value=79.80
+ Z04#S0048#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z04#S0048#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z04#S0048#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=29.02
+ Z04#S0048#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.28
+ Z04#S0048#8232687999 column=env:air_temp, timestamp=1798280778263, value=21.42
+ Z04#S0048#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232687999 column=env:humidity, timestamp=1798280778263, value=78.44
+ Z04#S0048#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z04#S0048#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.42
+ Z04#S0048#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=30.69
+ Z04#S0048#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.78
+ Z04#S0048#8232688899 column=env:air_temp, timestamp=1798280778263, value=18.72
+ Z04#S0048#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232688899 column=env:humidity, timestamp=1798280778263, value=75.30
+ Z04#S0048#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z04#S0048#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.56
+ Z04#S0048#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=32.29
+ Z04#S0048#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.51
+ Z04#S0048#8232689799 column=env:air_temp, timestamp=1798280778263, value=19.82
+ Z04#S0048#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232689799 column=env:humidity, timestamp=1798280778263, value=77.89
+ Z04#S0048#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z04#S0048#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.36
+ Z04#S0048#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=32.32
+ Z04#S0048#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=19.26
+ Z04#S0048#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.96
+ Z04#S0048#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232690699 column=env:humidity, timestamp=1798280778263, value=73.31
+ Z04#S0048#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z04#S0048#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.38
+ Z04#S0048#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=34.67
+ Z04#S0048#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=20.42
+ Z04#S0048#8232691599 column=env:air_temp, timestamp=1798280778263, value=22.46
+ Z04#S0048#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232691599 column=env:humidity, timestamp=1798280778263, value=73.80
+ Z04#S0048#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z04#S0048#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.27
+ Z04#S0048#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=35.19
+ Z04#S0048#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.75
+ Z04#S0048#8232692499 column=env:air_temp, timestamp=1798280778263, value=22.86
+ Z04#S0048#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232692499 column=env:humidity, timestamp=1798280778263, value=71.86
+ Z04#S0048#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z04#S0048#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.39
+ Z04#S0048#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=31.51
+ Z04#S0048#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=21.73
+ Z04#S0048#8232693399 column=env:air_temp, timestamp=1798280778263, value=22.33
+ Z04#S0048#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232693399 column=env:humidity, timestamp=1798280778263, value=72.29
+ Z04#S0048#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z04#S0048#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z04#S0048#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=34.50
+ Z04#S0048#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=22.08
+10 row(s) in 0.0900 seconds
+
+TIMING|latest_10_by_prefix|0.0912353
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=32.64
+ env:farm_zone timestamp=1798280778263, value=Z02
+ env:humidity timestamp=1798280778263, value=44.91
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0001
+ env:ts timestamp=1798280778263, value=2026-01-01 12:30:00
+ soil:ph_level timestamp=1798280778263, value=6.45
+ soil:soil_moisture timestamp=1798280778263, value=35.41
+ soil:soil_temp timestamp=1798280778263, value=27.68
+1 row(s) in 0.0080 seconds
+
+TIMING|point_get|0.008077
+ROW  COLUMN+CELL
+ Z02#S0001#8232685299 column=env:air_temp, timestamp=1798280778263, value=21.14
+ Z02#S0001#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232685299 column=env:humidity, timestamp=1798280778263, value=79.81
+ Z02#S0001#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z02#S0001#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.49
+ Z02#S0001#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=30.94
+ Z02#S0001#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=19.32
+ Z02#S0001#8232686199 column=env:air_temp, timestamp=1798280778263, value=18.24
+ Z02#S0001#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232686199 column=env:humidity, timestamp=1798280778263, value=71.38
+ Z02#S0001#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z02#S0001#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.33
+ Z02#S0001#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=31.53
+ Z02#S0001#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=21.11
+ Z02#S0001#8232687099 column=env:air_temp, timestamp=1798280778263, value=20.81
+ Z02#S0001#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232687099 column=env:humidity, timestamp=1798280778263, value=75.14
+ Z02#S0001#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z02#S0001#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.45
+ Z02#S0001#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=33.93
+ Z02#S0001#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=21.53
+ Z02#S0001#8232687999 column=env:air_temp, timestamp=1798280778263, value=19.73
+ Z02#S0001#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232687999 column=env:humidity, timestamp=1798280778263, value=80.21
+ Z02#S0001#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z02#S0001#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.25
+ Z02#S0001#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=29.56
+ Z02#S0001#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.09
+ Z02#S0001#8232688899 column=env:air_temp, timestamp=1798280778263, value=19.79
+ Z02#S0001#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232688899 column=env:humidity, timestamp=1798280778263, value=79.13
+ Z02#S0001#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z02#S0001#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.55
+ Z02#S0001#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=33.47
+ Z02#S0001#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=19.37
+ Z02#S0001#8232689799 column=env:air_temp, timestamp=1798280778263, value=21.89
+ Z02#S0001#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232689799 column=env:humidity, timestamp=1798280778263, value=77.69
+ Z02#S0001#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z02#S0001#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z02#S0001#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=32.92
+ Z02#S0001#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=21.32
+ Z02#S0001#8232690699 column=env:air_temp, timestamp=1798280778263, value=20.66
+ Z02#S0001#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232690699 column=env:humidity, timestamp=1798280778263, value=75.60
+ Z02#S0001#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z02#S0001#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z02#S0001#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=36.35
+ Z02#S0001#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=21.18
+ Z02#S0001#8232691599 column=env:air_temp, timestamp=1798280778263, value=21.57
+ Z02#S0001#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232691599 column=env:humidity, timestamp=1798280778263, value=74.42
+ Z02#S0001#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z02#S0001#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.34
+ Z02#S0001#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=33.50
+ Z02#S0001#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=20.99
+ Z02#S0001#8232692499 column=env:air_temp, timestamp=1798280778263, value=21.15
+ Z02#S0001#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232692499 column=env:humidity, timestamp=1798280778263, value=78.08
+ Z02#S0001#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z02#S0001#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.36
+ Z02#S0001#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=31.52
+ Z02#S0001#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=20.50
+ Z02#S0001#8232693399 column=env:air_temp, timestamp=1798280778263, value=24.74
+ Z02#S0001#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232693399 column=env:humidity, timestamp=1798280778263, value=69.51
+ Z02#S0001#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z02#S0001#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.27
+ Z02#S0001#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=31.96
+ Z02#S0001#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=22.52
+10 row(s) in 0.0360 seconds
+
+TIMING|latest_10_by_prefix|0.0360032
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=26.28
+ env:farm_zone timestamp=1798280778263, value=Z02
+ env:humidity timestamp=1798280778263, value=58.80
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0021
+ env:ts timestamp=1798280778263, value=2026-01-01 20:15:00
+ soil:ph_level timestamp=1798280778263, value=6.54
+ soil:soil_moisture timestamp=1798280778263, value=33.26
+ soil:soil_temp timestamp=1798280778263, value=23.54
+1 row(s) in 0.0040 seconds
+
+TIMING|point_get|0.0055262
+ROW  COLUMN+CELL
+ Z02#S0021#8232685299 column=env:air_temp, timestamp=1798280778263, value=19.48
+ Z02#S0021#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232685299 column=env:humidity, timestamp=1798280778263, value=80.63
+ Z02#S0021#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z02#S0021#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.52
+ Z02#S0021#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=33.09
+ Z02#S0021#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.36
+ Z02#S0021#8232686199 column=env:air_temp, timestamp=1798280778263, value=21.98
+ Z02#S0021#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232686199 column=env:humidity, timestamp=1798280778263, value=84.58
+ Z02#S0021#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z02#S0021#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.35
+ Z02#S0021#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=35.91
+ Z02#S0021#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=21.40
+ Z02#S0021#8232687099 column=env:air_temp, timestamp=1798280778263, value=20.96
+ Z02#S0021#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232687099 column=env:humidity, timestamp=1798280778263, value=81.28
+ Z02#S0021#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z02#S0021#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.38
+ Z02#S0021#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=33.85
+ Z02#S0021#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.25
+ Z02#S0021#8232687999 column=env:air_temp, timestamp=1798280778263, value=21.75
+ Z02#S0021#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232687999 column=env:humidity, timestamp=1798280778263, value=78.15
+ Z02#S0021#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z02#S0021#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.47
+ Z02#S0021#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=30.26
+ Z02#S0021#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=21.16
+ Z02#S0021#8232688899 column=env:air_temp, timestamp=1798280778263, value=22.20
+ Z02#S0021#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232688899 column=env:humidity, timestamp=1798280778263, value=74.93
+ Z02#S0021#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z02#S0021#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.60
+ Z02#S0021#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=35.64
+ Z02#S0021#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.97
+ Z02#S0021#8232689799 column=env:air_temp, timestamp=1798280778263, value=20.89
+ Z02#S0021#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232689799 column=env:humidity, timestamp=1798280778263, value=76.10
+ Z02#S0021#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z02#S0021#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.41
+ Z02#S0021#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=32.68
+ Z02#S0021#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=20.99
+ Z02#S0021#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.52
+ Z02#S0021#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232690699 column=env:humidity, timestamp=1798280778263, value=71.68
+ Z02#S0021#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z02#S0021#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.34
+ Z02#S0021#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=32.27
+ Z02#S0021#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=21.38
+ Z02#S0021#8232691599 column=env:air_temp, timestamp=1798280778263, value=20.68
+ Z02#S0021#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232691599 column=env:humidity, timestamp=1798280778263, value=72.18
+ Z02#S0021#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z02#S0021#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.37
+ Z02#S0021#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=33.24
+ Z02#S0021#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.24
+ Z02#S0021#8232692499 column=env:air_temp, timestamp=1798280778263, value=21.29
+ Z02#S0021#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232692499 column=env:humidity, timestamp=1798280778263, value=72.96
+ Z02#S0021#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z02#S0021#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.45
+ Z02#S0021#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=36.51
+ Z02#S0021#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=20.07
+ Z02#S0021#8232693399 column=env:air_temp, timestamp=1798280778263, value=23.99
+ Z02#S0021#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232693399 column=env:humidity, timestamp=1798280778263, value=73.74
+ Z02#S0021#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z02#S0021#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.54
+ Z02#S0021#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=32.56
+ Z02#S0021#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=21.04
+10 row(s) in 0.0270 seconds
+
+TIMING|latest_10_by_prefix|0.0285487
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=29.21
+ env:farm_zone timestamp=1798280778263, value=Z01
+ env:humidity timestamp=1798280778263, value=55.02
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0025
+ env:ts timestamp=1798280778263, value=2026-01-01 17:45:00
+ soil:ph_level timestamp=1798280778263, value=6.29
+ soil:soil_moisture timestamp=1798280778263, value=31.20
+ soil:soil_temp timestamp=1798280778263, value=26.46
+1 row(s) in 0.0020 seconds
+
+TIMING|point_get|0.0076605
+ROW  COLUMN+CELL
+ Z01#S0025#8232685299 column=env:air_temp, timestamp=1798280778263, value=22.09
+ Z01#S0025#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232685299 column=env:humidity, timestamp=1798280778263, value=79.90
+ Z01#S0025#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z01#S0025#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z01#S0025#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=31.31
+ Z01#S0025#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=19.62
+ Z01#S0025#8232686199 column=env:air_temp, timestamp=1798280778263, value=19.56
+ Z01#S0025#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232686199 column=env:humidity, timestamp=1798280778263, value=76.95
+ Z01#S0025#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z01#S0025#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.25
+ Z01#S0025#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=34.94
+ Z01#S0025#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=20.40
+ Z01#S0025#8232687099 column=env:air_temp, timestamp=1798280778263, value=21.66
+ Z01#S0025#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232687099 column=env:humidity, timestamp=1798280778263, value=76.69
+ Z01#S0025#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z01#S0025#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.24
+ Z01#S0025#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=29.92
+ Z01#S0025#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.67
+ Z01#S0025#8232687999 column=env:air_temp, timestamp=1798280778263, value=22.14
+ Z01#S0025#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232687999 column=env:humidity, timestamp=1798280778263, value=77.09
+ Z01#S0025#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z01#S0025#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.20
+ Z01#S0025#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=33.26
+ Z01#S0025#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.54
+ Z01#S0025#8232688899 column=env:air_temp, timestamp=1798280778263, value=21.44
+ Z01#S0025#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232688899 column=env:humidity, timestamp=1798280778263, value=78.15
+ Z01#S0025#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z01#S0025#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.36
+ Z01#S0025#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=31.44
+ Z01#S0025#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=21.45
+ Z01#S0025#8232689799 column=env:air_temp, timestamp=1798280778263, value=23.02
+ Z01#S0025#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232689799 column=env:humidity, timestamp=1798280778263, value=80.30
+ Z01#S0025#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z01#S0025#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.33
+ Z01#S0025#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=29.03
+ Z01#S0025#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=21.99
+ Z01#S0025#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.14
+ Z01#S0025#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232690699 column=env:humidity, timestamp=1798280778263, value=76.14
+ Z01#S0025#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=5.6
+ Z01#S0025#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z01#S0025#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z01#S0025#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=30.80
+ Z01#S0025#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=21.73
+ Z01#S0025#8232691599 column=env:air_temp, timestamp=1798280778263, value=20.97
+ Z01#S0025#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232691599 column=env:humidity, timestamp=1798280778263, value=74.46
+ Z01#S0025#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z01#S0025#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.33
+ Z01#S0025#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=33.56
+ Z01#S0025#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.33
+ Z01#S0025#8232692499 column=env:air_temp, timestamp=1798280778263, value=21.45
+ Z01#S0025#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232692499 column=env:humidity, timestamp=1798280778263, value=81.24
+ Z01#S0025#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z01#S0025#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.19
+ Z01#S0025#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=34.23
+ Z01#S0025#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=22.78
+ Z01#S0025#8232693399 column=env:air_temp, timestamp=1798280778263, value=21.24
+ Z01#S0025#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232693399 column=env:humidity, timestamp=1798280778263, value=71.37
+ Z01#S0025#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z01#S0025#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.31
+ Z01#S0025#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=31.82
+ Z01#S0025#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=20.83
+10 row(s) in 0.0190 seconds
+
+TIMING|latest_10_by_prefix|0.0206107
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=33.66
+ env:farm_zone timestamp=1798280778263, value=Z05
+ env:humidity timestamp=1798280778263, value=45.65
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0004
+ env:ts timestamp=1798280778263, value=2026-01-01 12:30:00
+ soil:ph_level timestamp=1798280778263, value=6.58
+ soil:soil_moisture timestamp=1798280778263, value=34.64
+ soil:soil_temp timestamp=1798280778263, value=27.57
+1 row(s) in 0.0070 seconds
+
+TIMING|point_get|0.0062883
+ROW  COLUMN+CELL
+ Z05#S0004#8232685299 column=env:air_temp, timestamp=1798280778263, value=19.98
+ Z05#S0004#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0004#8232685299 column=env:humidity, timestamp=1798280778263, value=77.60
+ Z05#S0004#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0004#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0004
+ Z05#S0004#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z05#S0004#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.50
+ Z05#S0004#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=40.33
+ Z05#S0004#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=21.18
+ Z05#S0004#8232686199 column=env:air_temp, timestamp=1798280778263, value=22.00
+ Z05#S0004#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0004#8232686199 column=env:humidity, timestamp=1798280778263, value=75.65
+ Z05#S0004#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0004#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0004
+ Z05#S0004#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z05#S0004#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z05#S0004#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=34.53
+ Z05#S0004#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=21.10
+ Z05#S0004#8232687099 column=env:air_temp, timestamp=1798280778263, value=21.64
+ Z05#S0004#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0004#8232687099 column=env:humidity, timestamp=1798280778263, value=77.44
+ Z05#S0004#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0004#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0004
+ Z05#S0004#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z05#S0004#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.60
+ Z05#S0004#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=34.89
+ Z05#S0004#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=21.10
+ Z05#S0004#8232687999 column=env:air_temp, timestamp=1798280778263, value=20.18
+ Z05#S0004#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0004#8232687999 column=env:humidity, timestamp=1798280778263, value=77.29
+ Z05#S0004#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0004#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0004
+ Z05#S0004#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z05#S0004#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.51
+ Z05#S0004#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=31.19
+ Z05#S0004#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=19.67
+ Z05#S0004#8232688899 column=env:air_temp, timestamp=1798280778263, value=21.04
+ Z05#S0004#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0004#8232688899 column=env:humidity, timestamp=1798280778263, value=81.49
+ Z05#S0004#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0004#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0004
+ Z05#S0004#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z05#S0004#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.66
+ Z05#S0004#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=32.30
+ Z05#S0004#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.80
+ Z05#S0004#8232689799 column=env:air_temp, timestamp=1798280778263, value=22.63
+ Z05#S0004#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0004#8232689799 column=env:humidity, timestamp=1798280778263, value=76.46
+ Z05#S0004#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0004#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0004
+ Z05#S0004#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z05#S0004#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.51
+ Z05#S0004#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=34.34
+ Z05#S0004#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=21.66
+ Z05#S0004#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.02
+ Z05#S0004#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0004#8232690699 column=env:humidity, timestamp=1798280778263, value=73.27
+ Z05#S0004#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0004#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0004
+ Z05#S0004#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z05#S0004#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.74
+ Z05#S0004#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=36.68
+ Z05#S0004#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=20.09
+ Z05#S0004#8232691599 column=env:air_temp, timestamp=1798280778263, value=21.88
+ Z05#S0004#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0004#8232691599 column=env:humidity, timestamp=1798280778263, value=69.11
+ Z05#S0004#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0004#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0004
+ Z05#S0004#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z05#S0004#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.65
+ Z05#S0004#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=34.16
+ Z05#S0004#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.41
+ Z05#S0004#8232692499 column=env:air_temp, timestamp=1798280778263, value=21.53
+ Z05#S0004#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0004#8232692499 column=env:humidity, timestamp=1798280778263, value=75.01
+ Z05#S0004#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0004#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0004
+ Z05#S0004#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z05#S0004#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.57
+ Z05#S0004#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=37.87
+ Z05#S0004#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=20.34
+ Z05#S0004#8232693399 column=env:air_temp, timestamp=1798280778263, value=24.08
+ Z05#S0004#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0004#8232693399 column=env:humidity, timestamp=1798280778263, value=73.72
+ Z05#S0004#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0004#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0004
+ Z05#S0004#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z05#S0004#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.71
+ Z05#S0004#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=32.68
+ Z05#S0004#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=20.39
+10 row(s) in 0.0190 seconds
+
+TIMING|latest_10_by_prefix|0.020644
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=30.26
+ env:farm_zone timestamp=1798280778263, value=Z02
+ env:humidity timestamp=1798280778263, value=49.25
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0046
+ env:ts timestamp=1798280778263, value=2026-01-01 11:00:00
+ soil:ph_level timestamp=1798280778263, value=6.21
+ soil:soil_moisture timestamp=1798280778263, value=31.32
+ soil:soil_temp timestamp=1798280778263, value=27.01
+1 row(s) in 0.0020 seconds
+
+TIMING|point_get|0.0038274
+ROW  COLUMN+CELL
+ Z02#S0046#8232685299 column=env:air_temp, timestamp=1798280778263, value=21.65
+ Z02#S0046#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0046#8232685299 column=env:humidity, timestamp=1798280778263, value=81.51
+ Z02#S0046#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0046#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0046
+ Z02#S0046#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z02#S0046#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.24
+ Z02#S0046#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=38.41
+ Z02#S0046#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.36
+ Z02#S0046#8232686199 column=env:air_temp, timestamp=1798280778263, value=20.28
+ Z02#S0046#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0046#8232686199 column=env:humidity, timestamp=1798280778263, value=80.99
+ Z02#S0046#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0046#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0046
+ Z02#S0046#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z02#S0046#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.40
+ Z02#S0046#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=33.39
+ Z02#S0046#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=20.84
+ Z02#S0046#8232687099 column=env:air_temp, timestamp=1798280778263, value=21.76
+ Z02#S0046#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0046#8232687099 column=env:humidity, timestamp=1798280778263, value=85.15
+ Z02#S0046#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0046#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0046
+ Z02#S0046#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z02#S0046#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.40
+ Z02#S0046#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=31.03
+ Z02#S0046#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.70
+ Z02#S0046#8232687999 column=env:air_temp, timestamp=1798280778263, value=21.20
+ Z02#S0046#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0046#8232687999 column=env:humidity, timestamp=1798280778263, value=80.28
+ Z02#S0046#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0046#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0046
+ Z02#S0046#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z02#S0046#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.27
+ Z02#S0046#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=34.47
+ Z02#S0046#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.52
+ Z02#S0046#8232688899 column=env:air_temp, timestamp=1798280778263, value=22.22
+ Z02#S0046#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0046#8232688899 column=env:humidity, timestamp=1798280778263, value=78.90
+ Z02#S0046#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0046#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0046
+ Z02#S0046#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z02#S0046#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.44
+ Z02#S0046#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=34.19
+ Z02#S0046#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.29
+ Z02#S0046#8232689799 column=env:air_temp, timestamp=1798280778263, value=21.03
+ Z02#S0046#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0046#8232689799 column=env:humidity, timestamp=1798280778263, value=77.66
+ Z02#S0046#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0046#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0046
+ Z02#S0046#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z02#S0046#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.44
+ Z02#S0046#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=30.67
+ Z02#S0046#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=20.06
+ Z02#S0046#8232690699 column=env:air_temp, timestamp=1798280778263, value=20.17
+ Z02#S0046#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0046#8232690699 column=env:humidity, timestamp=1798280778263, value=77.55
+ Z02#S0046#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0046#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0046
+ Z02#S0046#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z02#S0046#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z02#S0046#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=33.72
+ Z02#S0046#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=20.15
+ Z02#S0046#8232691599 column=env:air_temp, timestamp=1798280778263, value=22.10
+ Z02#S0046#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0046#8232691599 column=env:humidity, timestamp=1798280778263, value=74.08
+ Z02#S0046#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0046#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0046
+ Z02#S0046#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z02#S0046#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.34
+ Z02#S0046#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=33.12
+ Z02#S0046#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=20.57
+ Z02#S0046#8232692499 column=env:air_temp, timestamp=1798280778263, value=23.06
+ Z02#S0046#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0046#8232692499 column=env:humidity, timestamp=1798280778263, value=72.94
+ Z02#S0046#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0046#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0046
+ Z02#S0046#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z02#S0046#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.45
+ Z02#S0046#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=31.73
+ Z02#S0046#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=20.77
+ Z02#S0046#8232693399 column=env:air_temp, timestamp=1798280778263, value=20.37
+ Z02#S0046#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0046#8232693399 column=env:humidity, timestamp=1798280778263, value=70.59
+ Z02#S0046#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0046#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0046
+ Z02#S0046#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z02#S0046#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.44
+ Z02#S0046#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=35.28
+ Z02#S0046#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=22.34
+10 row(s) in 0.0230 seconds
+
+TIMING|latest_10_by_prefix|0.0225533
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=21.22
+ env:farm_zone timestamp=1798280778263, value=Z05
+ env:humidity timestamp=1798280778263, value=78.32
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0019
+ env:ts timestamp=1798280778263, value=2026-01-01 00:00:00
+ soil:ph_level timestamp=1798280778263, value=6.62
+ soil:soil_moisture timestamp=1798280778263, value=36.59
+ soil:soil_temp timestamp=1798280778263, value=21.83
+1 row(s) in 0.0000 seconds
+
+TIMING|point_get|0.0043579
+ROW  COLUMN+CELL
+ Z05#S0019#8232685299 column=env:air_temp, timestamp=1798280778263, value=19.80
+ Z05#S0019#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0019#8232685299 column=env:humidity, timestamp=1798280778263, value=74.31
+ Z05#S0019#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0019#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0019
+ Z05#S0019#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z05#S0019#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.73
+ Z05#S0019#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=37.30
+ Z05#S0019#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.60
+ Z05#S0019#8232686199 column=env:air_temp, timestamp=1798280778263, value=20.24
+ Z05#S0019#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0019#8232686199 column=env:humidity, timestamp=1798280778263, value=83.06
+ Z05#S0019#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0019#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0019
+ Z05#S0019#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z05#S0019#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.52
+ Z05#S0019#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=34.74
+ Z05#S0019#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=20.85
+ Z05#S0019#8232687099 column=env:air_temp, timestamp=1798280778263, value=19.89
+ Z05#S0019#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0019#8232687099 column=env:humidity, timestamp=1798280778263, value=78.81
+ Z05#S0019#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0019#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0019
+ Z05#S0019#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z05#S0019#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.56
+ Z05#S0019#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=35.60
+ Z05#S0019#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.03
+ Z05#S0019#8232687999 column=env:air_temp, timestamp=1798280778263, value=20.68
+ Z05#S0019#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0019#8232687999 column=env:humidity, timestamp=1798280778263, value=79.60
+ Z05#S0019#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0019#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0019
+ Z05#S0019#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z05#S0019#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.65
+ Z05#S0019#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=32.06
+ Z05#S0019#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=19.80
+ Z05#S0019#8232688899 column=env:air_temp, timestamp=1798280778263, value=21.78
+ Z05#S0019#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0019#8232688899 column=env:humidity, timestamp=1798280778263, value=74.11
+ Z05#S0019#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0019#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0019
+ Z05#S0019#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z05#S0019#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.60
+ Z05#S0019#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=33.32
+ Z05#S0019#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=19.81
+ Z05#S0019#8232689799 column=env:air_temp, timestamp=1798280778263, value=21.03
+ Z05#S0019#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0019#8232689799 column=env:humidity, timestamp=1798280778263, value=76.04
+ Z05#S0019#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0019#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0019
+ Z05#S0019#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z05#S0019#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.63
+ Z05#S0019#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=36.87
+ Z05#S0019#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=21.30
+ Z05#S0019#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.23
+ Z05#S0019#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0019#8232690699 column=env:humidity, timestamp=1798280778263, value=76.65
+ Z05#S0019#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0019#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0019
+ Z05#S0019#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z05#S0019#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.61
+ Z05#S0019#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=38.25
+ Z05#S0019#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=21.07
+ Z05#S0019#8232691599 column=env:air_temp, timestamp=1798280778263, value=22.17
+ Z05#S0019#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0019#8232691599 column=env:humidity, timestamp=1798280778263, value=77.49
+ Z05#S0019#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0019#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0019
+ Z05#S0019#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z05#S0019#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.69
+ Z05#S0019#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=34.86
+ Z05#S0019#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.11
+ Z05#S0019#8232692499 column=env:air_temp, timestamp=1798280778263, value=21.76
+ Z05#S0019#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0019#8232692499 column=env:humidity, timestamp=1798280778263, value=70.42
+ Z05#S0019#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0019#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0019
+ Z05#S0019#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z05#S0019#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.62
+ Z05#S0019#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=36.11
+ Z05#S0019#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=21.78
+ Z05#S0019#8232693399 column=env:air_temp, timestamp=1798280778263, value=22.68
+ Z05#S0019#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0019#8232693399 column=env:humidity, timestamp=1798280778263, value=67.96
+ Z05#S0019#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0019#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0019
+ Z05#S0019#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z05#S0019#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.61
+ Z05#S0019#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=39.52
+ Z05#S0019#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=21.37
+10 row(s) in 0.0140 seconds
+
+TIMING|latest_10_by_prefix|0.0165896
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=32.10
+ env:farm_zone timestamp=1798280778263, value=Z01
+ env:humidity timestamp=1798280778263, value=44.11
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0020
+ env:ts timestamp=1798280778263, value=2026-01-01 16:00:00
+ soil:ph_level timestamp=1798280778263, value=6.69
+ soil:soil_moisture timestamp=1798280778263, value=31.46
+ soil:soil_temp timestamp=1798280778263, value=27.03
+1 row(s) in 0.0030 seconds
+
+TIMING|point_get|0.0030286
+ROW  COLUMN+CELL
+ Z01#S0020#8232685299 column=env:air_temp, timestamp=1798280778263, value=17.98
+ Z01#S0020#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0020#8232685299 column=env:humidity, timestamp=1798280778263, value=82.03
+ Z01#S0020#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=1.5
+ Z01#S0020#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0020
+ Z01#S0020#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z01#S0020#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.55
+ Z01#S0020#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=34.83
+ Z01#S0020#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.15
+ Z01#S0020#8232686199 column=env:air_temp, timestamp=1798280778263, value=20.02
+ Z01#S0020#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0020#8232686199 column=env:humidity, timestamp=1798280778263, value=77.00
+ Z01#S0020#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0020#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0020
+ Z01#S0020#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z01#S0020#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.73
+ Z01#S0020#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=32.58
+ Z01#S0020#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=21.16
+ Z01#S0020#8232687099 column=env:air_temp, timestamp=1798280778263, value=18.89
+ Z01#S0020#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0020#8232687099 column=env:humidity, timestamp=1798280778263, value=81.05
+ Z01#S0020#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0020#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0020
+ Z01#S0020#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z01#S0020#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.63
+ Z01#S0020#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=39.47
+ Z01#S0020#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=19.50
+ Z01#S0020#8232687999 column=env:air_temp, timestamp=1798280778263, value=20.71
+ Z01#S0020#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0020#8232687999 column=env:humidity, timestamp=1798280778263, value=80.77
+ Z01#S0020#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0020#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0020
+ Z01#S0020#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z01#S0020#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.73
+ Z01#S0020#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=37.16
+ Z01#S0020#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.30
+ Z01#S0020#8232688899 column=env:air_temp, timestamp=1798280778263, value=22.27
+ Z01#S0020#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0020#8232688899 column=env:humidity, timestamp=1798280778263, value=81.38
+ Z01#S0020#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0020#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0020
+ Z01#S0020#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z01#S0020#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.52
+ Z01#S0020#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=34.25
+ Z01#S0020#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.83
+ Z01#S0020#8232689799 column=env:air_temp, timestamp=1798280778263, value=21.28
+ Z01#S0020#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0020#8232689799 column=env:humidity, timestamp=1798280778263, value=77.97
+ Z01#S0020#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0020#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0020
+ Z01#S0020#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z01#S0020#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.52
+ Z01#S0020#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=35.57
+ Z01#S0020#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=21.21
+ Z01#S0020#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.97
+ Z01#S0020#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0020#8232690699 column=env:humidity, timestamp=1798280778263, value=73.38
+ Z01#S0020#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0020#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0020
+ Z01#S0020#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z01#S0020#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.68
+ Z01#S0020#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=38.25
+ Z01#S0020#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=20.29
+ Z01#S0020#8232691599 column=env:air_temp, timestamp=1798280778263, value=21.92
+ Z01#S0020#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0020#8232691599 column=env:humidity, timestamp=1798280778263, value=78.30
+ Z01#S0020#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0020#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0020
+ Z01#S0020#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z01#S0020#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.47
+ Z01#S0020#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=34.24
+ Z01#S0020#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.51
+ Z01#S0020#8232692499 column=env:air_temp, timestamp=1798280778263, value=22.17
+ Z01#S0020#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0020#8232692499 column=env:humidity, timestamp=1798280778263, value=73.85
+ Z01#S0020#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0020#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0020
+ Z01#S0020#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z01#S0020#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.72
+ Z01#S0020#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=36.70
+ Z01#S0020#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=21.56
+ Z01#S0020#8232693399 column=env:air_temp, timestamp=1798280778263, value=22.11
+ Z01#S0020#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0020#8232693399 column=env:humidity, timestamp=1798280778263, value=73.41
+ Z01#S0020#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0020#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0020
+ Z01#S0020#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z01#S0020#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.71
+ Z01#S0020#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=30.63
+ Z01#S0020#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=21.60
+10 row(s) in 0.0160 seconds
+
+TIMING|latest_10_by_prefix|0.0151549
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=27.96
+ env:farm_zone timestamp=1798280778263, value=Z01
+ env:humidity timestamp=1798280778263, value=55.96
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0035
+ env:ts timestamp=1798280778263, value=2026-01-01 09:00:00
+ soil:ph_level timestamp=1798280778263, value=6.77
+ soil:soil_moisture timestamp=1798280778263, value=37.70
+ soil:soil_temp timestamp=1798280778263, value=25.48
+1 row(s) in 0.0030 seconds
+
+TIMING|point_get|0.0028871
+ROW  COLUMN+CELL
+ Z01#S0035#8232685299 column=env:air_temp, timestamp=1798280778263, value=20.48
+ Z01#S0035#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0035#8232685299 column=env:humidity, timestamp=1798280778263, value=79.27
+ Z01#S0035#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0035#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0035
+ Z01#S0035#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z01#S0035#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.63
+ Z01#S0035#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=35.00
+ Z01#S0035#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.78
+ Z01#S0035#8232686199 column=env:air_temp, timestamp=1798280778263, value=19.58
+ Z01#S0035#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0035#8232686199 column=env:humidity, timestamp=1798280778263, value=80.52
+ Z01#S0035#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0035#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0035
+ Z01#S0035#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z01#S0035#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.69
+ Z01#S0035#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=34.72
+ Z01#S0035#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=20.30
+ Z01#S0035#8232687099 column=env:air_temp, timestamp=1798280778263, value=21.11
+ Z01#S0035#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0035#8232687099 column=env:humidity, timestamp=1798280778263, value=78.98
+ Z01#S0035#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0035#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0035
+ Z01#S0035#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z01#S0035#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.81
+ Z01#S0035#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=40.01
+ Z01#S0035#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.48
+ Z01#S0035#8232687999 column=env:air_temp, timestamp=1798280778263, value=21.11
+ Z01#S0035#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0035#8232687999 column=env:humidity, timestamp=1798280778263, value=74.98
+ Z01#S0035#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0035#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0035
+ Z01#S0035#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z01#S0035#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.84
+ Z01#S0035#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=32.71
+ Z01#S0035#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=21.34
+ Z01#S0035#8232688899 column=env:air_temp, timestamp=1798280778263, value=21.86
+ Z01#S0035#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0035#8232688899 column=env:humidity, timestamp=1798280778263, value=76.99
+ Z01#S0035#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0035#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0035
+ Z01#S0035#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z01#S0035#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.81
+ Z01#S0035#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=32.56
+ Z01#S0035#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=21.32
+ Z01#S0035#8232689799 column=env:air_temp, timestamp=1798280778263, value=21.15
+ Z01#S0035#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0035#8232689799 column=env:humidity, timestamp=1798280778263, value=72.50
+ Z01#S0035#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0035#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0035
+ Z01#S0035#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z01#S0035#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.66
+ Z01#S0035#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=34.97
+ Z01#S0035#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=20.77
+ Z01#S0035#8232690699 column=env:air_temp, timestamp=1798280778263, value=20.55
+ Z01#S0035#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0035#8232690699 column=env:humidity, timestamp=1798280778263, value=76.34
+ Z01#S0035#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0035#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0035
+ Z01#S0035#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z01#S0035#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.69
+ Z01#S0035#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=34.87
+ Z01#S0035#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=21.39
+ Z01#S0035#8232691599 column=env:air_temp, timestamp=1798280778263, value=20.80
+ Z01#S0035#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0035#8232691599 column=env:humidity, timestamp=1798280778263, value=77.32
+ Z01#S0035#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=2.3
+ Z01#S0035#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0035
+ Z01#S0035#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z01#S0035#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.66
+ Z01#S0035#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=34.86
+ Z01#S0035#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.44
+ Z01#S0035#8232692499 column=env:air_temp, timestamp=1798280778263, value=22.17
+ Z01#S0035#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0035#8232692499 column=env:humidity, timestamp=1798280778263, value=73.43
+ Z01#S0035#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0035#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0035
+ Z01#S0035#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z01#S0035#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.52
+ Z01#S0035#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=36.75
+ Z01#S0035#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=20.20
+ Z01#S0035#8232693399 column=env:air_temp, timestamp=1798280778263, value=24.91
+ Z01#S0035#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0035#8232693399 column=env:humidity, timestamp=1798280778263, value=72.65
+ Z01#S0035#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0035#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0035
+ Z01#S0035#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z01#S0035#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.59
+ Z01#S0035#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=38.59
+ Z01#S0035#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=21.30
+10 row(s) in 0.0130 seconds
+
+TIMING|latest_10_by_prefix|0.0133674
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=32.75
+ env:farm_zone timestamp=1798280778263, value=Z05
+ env:humidity timestamp=1798280778263, value=48.04
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0044
+ env:ts timestamp=1798280778263, value=2026-01-01 17:00:00
+ soil:ph_level timestamp=1798280778263, value=6.45
+ soil:soil_moisture timestamp=1798280778263, value=37.58
+ soil:soil_temp timestamp=1798280778263, value=26.24
+1 row(s) in 0.0040 seconds
+
+TIMING|point_get|0.0042144
+ROW  COLUMN+CELL
+ Z05#S0044#8232685299 column=env:air_temp, timestamp=1798280778263, value=19.08
+ Z05#S0044#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0044#8232685299 column=env:humidity, timestamp=1798280778263, value=81.59
+ Z05#S0044#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.3
+ Z05#S0044#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0044
+ Z05#S0044#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z05#S0044#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.31
+ Z05#S0044#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=34.10
+ Z05#S0044#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=19.82
+ Z05#S0044#8232686199 column=env:air_temp, timestamp=1798280778263, value=19.58
+ Z05#S0044#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0044#8232686199 column=env:humidity, timestamp=1798280778263, value=79.27
+ Z05#S0044#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0044#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0044
+ Z05#S0044#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z05#S0044#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.53
+ Z05#S0044#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=34.45
+ Z05#S0044#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=18.45
+ Z05#S0044#8232687099 column=env:air_temp, timestamp=1798280778263, value=21.60
+ Z05#S0044#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0044#8232687099 column=env:humidity, timestamp=1798280778263, value=82.22
+ Z05#S0044#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0044#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0044
+ Z05#S0044#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z05#S0044#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.50
+ Z05#S0044#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=31.25
+ Z05#S0044#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.72
+ Z05#S0044#8232687999 column=env:air_temp, timestamp=1798280778263, value=22.47
+ Z05#S0044#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0044#8232687999 column=env:humidity, timestamp=1798280778263, value=77.46
+ Z05#S0044#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0044#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0044
+ Z05#S0044#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z05#S0044#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.35
+ Z05#S0044#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=31.44
+ Z05#S0044#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.29
+ Z05#S0044#8232688899 column=env:air_temp, timestamp=1798280778263, value=19.43
+ Z05#S0044#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0044#8232688899 column=env:humidity, timestamp=1798280778263, value=78.68
+ Z05#S0044#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0044#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0044
+ Z05#S0044#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z05#S0044#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.27
+ Z05#S0044#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=31.12
+ Z05#S0044#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.20
+ Z05#S0044#8232689799 column=env:air_temp, timestamp=1798280778263, value=24.23
+ Z05#S0044#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0044#8232689799 column=env:humidity, timestamp=1798280778263, value=83.68
+ Z05#S0044#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0044#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0044
+ Z05#S0044#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z05#S0044#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.30
+ Z05#S0044#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=35.10
+ Z05#S0044#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=21.11
+ Z05#S0044#8232690699 column=env:air_temp, timestamp=1798280778263, value=20.67
+ Z05#S0044#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0044#8232690699 column=env:humidity, timestamp=1798280778263, value=74.05
+ Z05#S0044#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0044#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0044
+ Z05#S0044#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z05#S0044#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.40
+ Z05#S0044#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=33.86
+ Z05#S0044#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=21.20
+ Z05#S0044#8232691599 column=env:air_temp, timestamp=1798280778263, value=22.11
+ Z05#S0044#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0044#8232691599 column=env:humidity, timestamp=1798280778263, value=71.45
+ Z05#S0044#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0044#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0044
+ Z05#S0044#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z05#S0044#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.38
+ Z05#S0044#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=33.60
+ Z05#S0044#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.21
+ Z05#S0044#8232692499 column=env:air_temp, timestamp=1798280778263, value=22.15
+ Z05#S0044#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0044#8232692499 column=env:humidity, timestamp=1798280778263, value=73.67
+ Z05#S0044#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0044#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0044
+ Z05#S0044#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z05#S0044#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z05#S0044#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=32.28
+ Z05#S0044#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=21.18
+ Z05#S0044#8232693399 column=env:air_temp, timestamp=1798280778263, value=20.26
+ Z05#S0044#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0044#8232693399 column=env:humidity, timestamp=1798280778263, value=71.61
+ Z05#S0044#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=2.6
+ Z05#S0044#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0044
+ Z05#S0044#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z05#S0044#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.37
+ Z05#S0044#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=30.60
+ Z05#S0044#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=21.72
+10 row(s) in 0.0180 seconds
+
+TIMING|latest_10_by_prefix|0.0175766
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=32.48
+ env:farm_zone timestamp=1798280778263, value=Z01
+ env:humidity timestamp=1798280778263, value=51.55
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0010
+ env:ts timestamp=1798280778263, value=2026-01-01 11:30:00
+ soil:ph_level timestamp=1798280778263, value=6.51
+ soil:soil_moisture timestamp=1798280778263, value=36.68
+ soil:soil_temp timestamp=1798280778263, value=27.04
+1 row(s) in 0.0040 seconds
+
+TIMING|point_get|0.0052074
+ROW  COLUMN+CELL
+ Z01#S0010#8232685299 column=env:air_temp, timestamp=1798280778263, value=21.05
+ Z01#S0010#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0010#8232685299 column=env:humidity, timestamp=1798280778263, value=80.00
+ Z01#S0010#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0010#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0010
+ Z01#S0010#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z01#S0010#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.44
+ Z01#S0010#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=34.33
+ Z01#S0010#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=21.20
+ Z01#S0010#8232686199 column=env:air_temp, timestamp=1798280778263, value=20.17
+ Z01#S0010#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0010#8232686199 column=env:humidity, timestamp=1798280778263, value=78.90
+ Z01#S0010#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0010#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0010
+ Z01#S0010#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z01#S0010#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.48
+ Z01#S0010#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=36.55
+ Z01#S0010#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=20.60
+ Z01#S0010#8232687099 column=env:air_temp, timestamp=1798280778263, value=21.24
+ Z01#S0010#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0010#8232687099 column=env:humidity, timestamp=1798280778263, value=79.06
+ Z01#S0010#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0010#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0010
+ Z01#S0010#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z01#S0010#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.33
+ Z01#S0010#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=35.89
+ Z01#S0010#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=19.73
+ Z01#S0010#8232687999 column=env:air_temp, timestamp=1798280778263, value=21.99
+ Z01#S0010#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0010#8232687999 column=env:humidity, timestamp=1798280778263, value=79.89
+ Z01#S0010#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0010#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0010
+ Z01#S0010#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z01#S0010#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.61
+ Z01#S0010#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=30.79
+ Z01#S0010#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=19.74
+ Z01#S0010#8232688899 column=env:air_temp, timestamp=1798280778263, value=21.14
+ Z01#S0010#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0010#8232688899 column=env:humidity, timestamp=1798280778263, value=74.67
+ Z01#S0010#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0010#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0010
+ Z01#S0010#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z01#S0010#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.52
+ Z01#S0010#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=33.09
+ Z01#S0010#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.74
+ Z01#S0010#8232689799 column=env:air_temp, timestamp=1798280778263, value=21.64
+ Z01#S0010#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0010#8232689799 column=env:humidity, timestamp=1798280778263, value=79.15
+ Z01#S0010#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0010#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0010
+ Z01#S0010#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z01#S0010#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.50
+ Z01#S0010#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=33.18
+ Z01#S0010#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=20.32
+ Z01#S0010#8232690699 column=env:air_temp, timestamp=1798280778263, value=23.17
+ Z01#S0010#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0010#8232690699 column=env:humidity, timestamp=1798280778263, value=74.56
+ Z01#S0010#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0010#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0010
+ Z01#S0010#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z01#S0010#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.31
+ Z01#S0010#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=32.88
+ Z01#S0010#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=20.67
+ Z01#S0010#8232691599 column=env:air_temp, timestamp=1798280778263, value=21.27
+ Z01#S0010#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0010#8232691599 column=env:humidity, timestamp=1798280778263, value=73.88
+ Z01#S0010#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0010#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0010
+ Z01#S0010#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z01#S0010#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.53
+ Z01#S0010#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=34.47
+ Z01#S0010#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=20.15
+ Z01#S0010#8232692499 column=env:air_temp, timestamp=1798280778263, value=21.65
+ Z01#S0010#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0010#8232692499 column=env:humidity, timestamp=1798280778263, value=72.07
+ Z01#S0010#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0010#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0010
+ Z01#S0010#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z01#S0010#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.48
+ Z01#S0010#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=34.63
+ Z01#S0010#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=20.61
+ Z01#S0010#8232693399 column=env:air_temp, timestamp=1798280778263, value=23.57
+ Z01#S0010#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0010#8232693399 column=env:humidity, timestamp=1798280778263, value=69.31
+ Z01#S0010#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0010#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0010
+ Z01#S0010#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z01#S0010#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.52
+ Z01#S0010#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=37.22
+ Z01#S0010#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=21.83
+10 row(s) in 0.0220 seconds
+
+TIMING|latest_10_by_prefix|0.0222466
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=30.80
+ env:farm_zone timestamp=1798280778263, value=Z05
+ env:humidity timestamp=1798280778263, value=47.69
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0049
+ env:ts timestamp=1798280778263, value=2026-01-01 10:00:00
+ soil:ph_level timestamp=1798280778263, value=6.37
+ soil:soil_moisture timestamp=1798280778263, value=31.62
+ soil:soil_temp timestamp=1798280778263, value=25.08
+1 row(s) in 0.0040 seconds
+
+TIMING|point_get|0.0045863
+ROW  COLUMN+CELL
+ Z05#S0049#8232685299 column=env:air_temp, timestamp=1798280778263, value=20.07
+ Z05#S0049#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0049#8232685299 column=env:humidity, timestamp=1798280778263, value=78.67
+ Z05#S0049#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0049#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0049
+ Z05#S0049#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z05#S0049#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.41
+ Z05#S0049#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=36.42
+ Z05#S0049#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=19.32
+ Z05#S0049#8232686199 column=env:air_temp, timestamp=1798280778263, value=20.49
+ Z05#S0049#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0049#8232686199 column=env:humidity, timestamp=1798280778263, value=78.97
+ Z05#S0049#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0049#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0049
+ Z05#S0049#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z05#S0049#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.35
+ Z05#S0049#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=35.13
+ Z05#S0049#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=21.03
+ Z05#S0049#8232687099 column=env:air_temp, timestamp=1798280778263, value=20.28
+ Z05#S0049#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0049#8232687099 column=env:humidity, timestamp=1798280778263, value=81.20
+ Z05#S0049#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0049#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0049
+ Z05#S0049#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z05#S0049#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.37
+ Z05#S0049#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=36.61
+ Z05#S0049#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.89
+ Z05#S0049#8232687999 column=env:air_temp, timestamp=1798280778263, value=19.87
+ Z05#S0049#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0049#8232687999 column=env:humidity, timestamp=1798280778263, value=80.94
+ Z05#S0049#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0049#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0049
+ Z05#S0049#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z05#S0049#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.49
+ Z05#S0049#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=32.58
+ Z05#S0049#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=21.20
+ Z05#S0049#8232688899 column=env:air_temp, timestamp=1798280778263, value=21.09
+ Z05#S0049#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0049#8232688899 column=env:humidity, timestamp=1798280778263, value=73.83
+ Z05#S0049#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0049#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0049
+ Z05#S0049#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z05#S0049#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.48
+ Z05#S0049#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=34.13
+ Z05#S0049#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.82
+ Z05#S0049#8232689799 column=env:air_temp, timestamp=1798280778263, value=21.27
+ Z05#S0049#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0049#8232689799 column=env:humidity, timestamp=1798280778263, value=73.38
+ Z05#S0049#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0049#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0049
+ Z05#S0049#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z05#S0049#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.52
+ Z05#S0049#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=33.76
+ Z05#S0049#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=20.59
+ Z05#S0049#8232690699 column=env:air_temp, timestamp=1798280778263, value=20.95
+ Z05#S0049#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0049#8232690699 column=env:humidity, timestamp=1798280778263, value=71.87
+ Z05#S0049#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0049#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0049
+ Z05#S0049#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z05#S0049#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.36
+ Z05#S0049#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=35.35
+ Z05#S0049#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=21.80
+ Z05#S0049#8232691599 column=env:air_temp, timestamp=1798280778263, value=21.18
+ Z05#S0049#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0049#8232691599 column=env:humidity, timestamp=1798280778263, value=72.36
+ Z05#S0049#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0049#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0049
+ Z05#S0049#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z05#S0049#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z05#S0049#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=30.83
+ Z05#S0049#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=20.57
+ Z05#S0049#8232692499 column=env:air_temp, timestamp=1798280778263, value=22.20
+ Z05#S0049#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0049#8232692499 column=env:humidity, timestamp=1798280778263, value=71.26
+ Z05#S0049#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0049#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0049
+ Z05#S0049#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z05#S0049#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z05#S0049#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=33.27
+ Z05#S0049#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=21.51
+ Z05#S0049#8232693399 column=env:air_temp, timestamp=1798280778263, value=21.93
+ Z05#S0049#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0049#8232693399 column=env:humidity, timestamp=1798280778263, value=75.85
+ Z05#S0049#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0049#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0049
+ Z05#S0049#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z05#S0049#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.54
+ Z05#S0049#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=31.69
+ Z05#S0049#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=21.02
+10 row(s) in 0.0200 seconds
+
+TIMING|latest_10_by_prefix|0.020413
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=21.30
+ env:farm_zone timestamp=1798280778263, value=Z01
+ env:humidity timestamp=1798280778263, value=78.84
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0000
+ env:ts timestamp=1798280778263, value=2026-01-01 03:45:00
+ soil:ph_level timestamp=1798280778263, value=6.29
+ soil:soil_moisture timestamp=1798280778263, value=28.09
+ soil:soil_temp timestamp=1798280778263, value=21.06
+1 row(s) in 0.0050 seconds
+
+TIMING|point_get|0.0062356
+ROW  COLUMN+CELL
+ Z01#S0000#8232685299 column=env:air_temp, timestamp=1798280778263, value=20.40
+ Z01#S0000#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0000#8232685299 column=env:humidity, timestamp=1798280778263, value=76.34
+ Z01#S0000#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0000#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0000
+ Z01#S0000#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z01#S0000#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.34
+ Z01#S0000#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=29.31
+ Z01#S0000#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.05
+ Z01#S0000#8232686199 column=env:air_temp, timestamp=1798280778263, value=19.86
+ Z01#S0000#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0000#8232686199 column=env:humidity, timestamp=1798280778263, value=77.07
+ Z01#S0000#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.8
+ Z01#S0000#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0000
+ Z01#S0000#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z01#S0000#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.37
+ Z01#S0000#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=30.71
+ Z01#S0000#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=19.73
+ Z01#S0000#8232687099 column=env:air_temp, timestamp=1798280778263, value=21.27
+ Z01#S0000#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0000#8232687099 column=env:humidity, timestamp=1798280778263, value=74.87
+ Z01#S0000#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0000#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0000
+ Z01#S0000#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z01#S0000#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.24
+ Z01#S0000#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=29.02
+ Z01#S0000#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=18.55
+ Z01#S0000#8232687999 column=env:air_temp, timestamp=1798280778263, value=21.36
+ Z01#S0000#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0000#8232687999 column=env:humidity, timestamp=1798280778263, value=79.53
+ Z01#S0000#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0000#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0000
+ Z01#S0000#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z01#S0000#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.21
+ Z01#S0000#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=32.10
+ Z01#S0000#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=21.31
+ Z01#S0000#8232688899 column=env:air_temp, timestamp=1798280778263, value=19.05
+ Z01#S0000#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0000#8232688899 column=env:humidity, timestamp=1798280778263, value=74.14
+ Z01#S0000#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0000#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0000
+ Z01#S0000#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z01#S0000#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.44
+ Z01#S0000#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=34.20
+ Z01#S0000#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=19.48
+ Z01#S0000#8232689799 column=env:air_temp, timestamp=1798280778263, value=19.27
+ Z01#S0000#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0000#8232689799 column=env:humidity, timestamp=1798280778263, value=74.56
+ Z01#S0000#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0000#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0000
+ Z01#S0000#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z01#S0000#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.16
+ Z01#S0000#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=31.73
+ Z01#S0000#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=20.71
+ Z01#S0000#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.80
+ Z01#S0000#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0000#8232690699 column=env:humidity, timestamp=1798280778263, value=73.06
+ Z01#S0000#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0000#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0000
+ Z01#S0000#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z01#S0000#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.51
+ Z01#S0000#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=31.43
+ Z01#S0000#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=20.63
+ Z01#S0000#8232691599 column=env:air_temp, timestamp=1798280778263, value=22.87
+ Z01#S0000#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0000#8232691599 column=env:humidity, timestamp=1798280778263, value=74.15
+ Z01#S0000#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0000#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0000
+ Z01#S0000#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z01#S0000#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.41
+ Z01#S0000#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=31.60
+ Z01#S0000#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.40
+ Z01#S0000#8232692499 column=env:air_temp, timestamp=1798280778263, value=22.20
+ Z01#S0000#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0000#8232692499 column=env:humidity, timestamp=1798280778263, value=73.64
+ Z01#S0000#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0000#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0000
+ Z01#S0000#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z01#S0000#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.29
+ Z01#S0000#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=33.87
+ Z01#S0000#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=21.84
+ Z01#S0000#8232693399 column=env:air_temp, timestamp=1798280778263, value=23.96
+ Z01#S0000#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0000#8232693399 column=env:humidity, timestamp=1798280778263, value=70.56
+ Z01#S0000#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0000#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0000
+ Z01#S0000#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z01#S0000#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.10
+ Z01#S0000#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=30.92
+ Z01#S0000#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=21.82
+10 row(s) in 0.0180 seconds
+
+TIMING|latest_10_by_prefix|0.0180373
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=33.37
+ env:farm_zone timestamp=1798280778263, value=Z05
+ env:humidity timestamp=1798280778263, value=41.71
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0014
+ env:ts timestamp=1798280778263, value=2026-01-01 12:30:00
+ soil:ph_level timestamp=1798280778263, value=6.59
+ soil:soil_moisture timestamp=1798280778263, value=32.33
+ soil:soil_temp timestamp=1798280778263, value=27.76
+1 row(s) in 0.0030 seconds
+
+TIMING|point_get|0.0040284
+ROW  COLUMN+CELL
+ Z05#S0014#8232685299 column=env:air_temp, timestamp=1798280778263, value=19.21
+ Z05#S0014#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0014#8232685299 column=env:humidity, timestamp=1798280778263, value=81.09
+ Z05#S0014#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0014#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0014
+ Z05#S0014#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z05#S0014#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.44
+ Z05#S0014#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=33.28
+ Z05#S0014#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=19.96
+ Z05#S0014#8232686199 column=env:air_temp, timestamp=1798280778263, value=21.50
+ Z05#S0014#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0014#8232686199 column=env:humidity, timestamp=1798280778263, value=79.20
+ Z05#S0014#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0014#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0014
+ Z05#S0014#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z05#S0014#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.46
+ Z05#S0014#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=34.93
+ Z05#S0014#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=21.15
+ Z05#S0014#8232687099 column=env:air_temp, timestamp=1798280778263, value=20.97
+ Z05#S0014#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0014#8232687099 column=env:humidity, timestamp=1798280778263, value=79.16
+ Z05#S0014#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0014#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0014
+ Z05#S0014#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z05#S0014#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.62
+ Z05#S0014#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=32.67
+ Z05#S0014#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.85
+ Z05#S0014#8232687999 column=env:air_temp, timestamp=1798280778263, value=21.80
+ Z05#S0014#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0014#8232687999 column=env:humidity, timestamp=1798280778263, value=78.62
+ Z05#S0014#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0014#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0014
+ Z05#S0014#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z05#S0014#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.62
+ Z05#S0014#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=34.02
+ Z05#S0014#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=19.52
+ Z05#S0014#8232688899 column=env:air_temp, timestamp=1798280778263, value=20.55
+ Z05#S0014#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0014#8232688899 column=env:humidity, timestamp=1798280778263, value=81.89
+ Z05#S0014#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0014#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0014
+ Z05#S0014#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z05#S0014#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.40
+ Z05#S0014#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=35.44
+ Z05#S0014#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=21.86
+ Z05#S0014#8232689799 column=env:air_temp, timestamp=1798280778263, value=20.47
+ Z05#S0014#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0014#8232689799 column=env:humidity, timestamp=1798280778263, value=76.01
+ Z05#S0014#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0014#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0014
+ Z05#S0014#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z05#S0014#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.57
+ Z05#S0014#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=36.58
+ Z05#S0014#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=20.43
+ Z05#S0014#8232690699 column=env:air_temp, timestamp=1798280778263, value=23.30
+ Z05#S0014#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0014#8232690699 column=env:humidity, timestamp=1798280778263, value=74.51
+ Z05#S0014#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0014#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0014
+ Z05#S0014#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z05#S0014#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.33
+ Z05#S0014#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=35.37
+ Z05#S0014#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=20.48
+ Z05#S0014#8232691599 column=env:air_temp, timestamp=1798280778263, value=22.06
+ Z05#S0014#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0014#8232691599 column=env:humidity, timestamp=1798280778263, value=77.13
+ Z05#S0014#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0014#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0014
+ Z05#S0014#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z05#S0014#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.48
+ Z05#S0014#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=32.95
+ Z05#S0014#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.83
+ Z05#S0014#8232692499 column=env:air_temp, timestamp=1798280778263, value=22.58
+ Z05#S0014#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0014#8232692499 column=env:humidity, timestamp=1798280778263, value=74.15
+ Z05#S0014#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0014#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0014
+ Z05#S0014#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z05#S0014#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.52
+ Z05#S0014#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=34.34
+ Z05#S0014#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=20.88
+ Z05#S0014#8232693399 column=env:air_temp, timestamp=1798280778263, value=22.91
+ Z05#S0014#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z05
+ Z05#S0014#8232693399 column=env:humidity, timestamp=1798280778263, value=68.55
+ Z05#S0014#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z05#S0014#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0014
+ Z05#S0014#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z05#S0014#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.52
+ Z05#S0014#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=34.51
+ Z05#S0014#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=21.16
+10 row(s) in 0.0170 seconds
+
+TIMING|latest_10_by_prefix|0.0165334
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=36.05
+ env:farm_zone timestamp=1798280778263, value=Z03
+ env:humidity timestamp=1798280778263, value=37.29
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0032
+ env:ts timestamp=1798280778263, value=2026-01-01 11:15:00
+ soil:ph_level timestamp=1798280778263, value=6.76
+ soil:soil_moisture timestamp=1798280778263, value=17.57
+ soil:soil_temp timestamp=1798280778263, value=28.15
+1 row(s) in 0.0050 seconds
+
+TIMING|point_get|0.0063217
+ROW  COLUMN+CELL
+ Z03#S0032#8232685299 column=env:air_temp, timestamp=1798280778263, value=22.97
+ Z03#S0032#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0032#8232685299 column=env:humidity, timestamp=1798280778263, value=73.72
+ Z03#S0032#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0032#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0032
+ Z03#S0032#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z03#S0032#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.77
+ Z03#S0032#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=21.60
+ Z03#S0032#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.67
+ Z03#S0032#8232686199 column=env:air_temp, timestamp=1798280778263, value=22.29
+ Z03#S0032#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0032#8232686199 column=env:humidity, timestamp=1798280778263, value=72.25
+ Z03#S0032#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0032#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0032
+ Z03#S0032#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z03#S0032#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.79
+ Z03#S0032#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=19.96
+ Z03#S0032#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=20.30
+ Z03#S0032#8232687099 column=env:air_temp, timestamp=1798280778263, value=23.46
+ Z03#S0032#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0032#8232687099 column=env:humidity, timestamp=1798280778263, value=71.91
+ Z03#S0032#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0032#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0032
+ Z03#S0032#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z03#S0032#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.80
+ Z03#S0032#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=16.78
+ Z03#S0032#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=21.73
+ Z03#S0032#8232687999 column=env:air_temp, timestamp=1798280778263, value=21.81
+ Z03#S0032#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0032#8232687999 column=env:humidity, timestamp=1798280778263, value=74.10
+ Z03#S0032#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0032#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0032
+ Z03#S0032#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z03#S0032#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.75
+ Z03#S0032#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=17.03
+ Z03#S0032#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.65
+ Z03#S0032#8232688899 column=env:air_temp, timestamp=1798280778263, value=24.93
+ Z03#S0032#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0032#8232688899 column=env:humidity, timestamp=1798280778263, value=60.67
+ Z03#S0032#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0032#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0032
+ Z03#S0032#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z03#S0032#8232688899 column=soil:ph_level, timestamp=1798280778263, value=7.00
+ Z03#S0032#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=17.65
+ Z03#S0032#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.08
+ Z03#S0032#8232689799 column=env:air_temp, timestamp=1798280778263, value=25.13
+ Z03#S0032#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0032#8232689799 column=env:humidity, timestamp=1798280778263, value=68.75
+ Z03#S0032#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0032#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0032
+ Z03#S0032#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z03#S0032#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.77
+ Z03#S0032#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=17.73
+ Z03#S0032#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=21.64
+ Z03#S0032#8232690699 column=env:air_temp, timestamp=1798280778263, value=22.97
+ Z03#S0032#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0032#8232690699 column=env:humidity, timestamp=1798280778263, value=67.81
+ Z03#S0032#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0032#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0032
+ Z03#S0032#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z03#S0032#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.76
+ Z03#S0032#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=20.50
+ Z03#S0032#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=20.60
+ Z03#S0032#8232691599 column=env:air_temp, timestamp=1798280778263, value=27.60
+ Z03#S0032#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0032#8232691599 column=env:humidity, timestamp=1798280778263, value=67.92
+ Z03#S0032#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0032#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0032
+ Z03#S0032#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z03#S0032#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.87
+ Z03#S0032#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=17.55
+ Z03#S0032#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.22
+ Z03#S0032#8232692499 column=env:air_temp, timestamp=1798280778263, value=26.58
+ Z03#S0032#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0032#8232692499 column=env:humidity, timestamp=1798280778263, value=63.15
+ Z03#S0032#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0032#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0032
+ Z03#S0032#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z03#S0032#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.53
+ Z03#S0032#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=16.10
+ Z03#S0032#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=21.05
+ Z03#S0032#8232693399 column=env:air_temp, timestamp=1798280778263, value=27.61
+ Z03#S0032#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0032#8232693399 column=env:humidity, timestamp=1798280778263, value=64.71
+ Z03#S0032#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0032#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0032
+ Z03#S0032#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z03#S0032#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.80
+ Z03#S0032#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=17.55
+ Z03#S0032#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=23.11
+10 row(s) in 0.0140 seconds
+
+TIMING|latest_10_by_prefix|0.0137183
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=34.81
+ env:farm_zone timestamp=1798280778263, value=Z02
+ env:humidity timestamp=1798280778263, value=45.22
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0031
+ env:ts timestamp=1798280778263, value=2026-01-01 16:15:00
+ soil:ph_level timestamp=1798280778263, value=6.49
+ soil:soil_moisture timestamp=1798280778263, value=31.96
+ soil:soil_temp timestamp=1798280778263, value=27.20
+1 row(s) in 0.0060 seconds
+
+TIMING|point_get|0.0051192
+ROW  COLUMN+CELL
+ Z02#S0031#8232685299 column=env:air_temp, timestamp=1798280778263, value=20.25
+ Z02#S0031#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0031#8232685299 column=env:humidity, timestamp=1798280778263, value=84.89
+ Z02#S0031#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0031#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0031
+ Z02#S0031#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z02#S0031#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.51
+ Z02#S0031#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=32.69
+ Z02#S0031#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.25
+ Z02#S0031#8232686199 column=env:air_temp, timestamp=1798280778263, value=19.67
+ Z02#S0031#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0031#8232686199 column=env:humidity, timestamp=1798280778263, value=74.35
+ Z02#S0031#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0031#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0031
+ Z02#S0031#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z02#S0031#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.45
+ Z02#S0031#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=37.09
+ Z02#S0031#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=20.38
+ Z02#S0031#8232687099 column=env:air_temp, timestamp=1798280778263, value=20.97
+ Z02#S0031#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0031#8232687099 column=env:humidity, timestamp=1798280778263, value=84.31
+ Z02#S0031#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0031#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0031
+ Z02#S0031#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z02#S0031#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z02#S0031#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=37.60
+ Z02#S0031#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.71
+ Z02#S0031#8232687999 column=env:air_temp, timestamp=1798280778263, value=21.25
+ Z02#S0031#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0031#8232687999 column=env:humidity, timestamp=1798280778263, value=76.16
+ Z02#S0031#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0031#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0031
+ Z02#S0031#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z02#S0031#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.58
+ Z02#S0031#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=33.57
+ Z02#S0031#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.55
+ Z02#S0031#8232688899 column=env:air_temp, timestamp=1798280778263, value=20.72
+ Z02#S0031#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0031#8232688899 column=env:humidity, timestamp=1798280778263, value=76.59
+ Z02#S0031#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0031#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0031
+ Z02#S0031#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z02#S0031#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.54
+ Z02#S0031#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=35.35
+ Z02#S0031#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=21.70
+ Z02#S0031#8232689799 column=env:air_temp, timestamp=1798280778263, value=21.74
+ Z02#S0031#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0031#8232689799 column=env:humidity, timestamp=1798280778263, value=77.86
+ Z02#S0031#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0031#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0031
+ Z02#S0031#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z02#S0031#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.52
+ Z02#S0031#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=34.83
+ Z02#S0031#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=20.51
+ Z02#S0031#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.45
+ Z02#S0031#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0031#8232690699 column=env:humidity, timestamp=1798280778263, value=72.42
+ Z02#S0031#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0031#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0031
+ Z02#S0031#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z02#S0031#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.30
+ Z02#S0031#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=31.86
+ Z02#S0031#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=20.91
+ Z02#S0031#8232691599 column=env:air_temp, timestamp=1798280778263, value=23.28
+ Z02#S0031#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0031#8232691599 column=env:humidity, timestamp=1798280778263, value=71.53
+ Z02#S0031#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0031#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0031
+ Z02#S0031#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z02#S0031#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.59
+ Z02#S0031#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=36.24
+ Z02#S0031#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=20.55
+ Z02#S0031#8232692499 column=env:air_temp, timestamp=1798280778263, value=22.65
+ Z02#S0031#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0031#8232692499 column=env:humidity, timestamp=1798280778263, value=75.35
+ Z02#S0031#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0031#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0031
+ Z02#S0031#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z02#S0031#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.59
+ Z02#S0031#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=34.16
+ Z02#S0031#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=21.44
+ Z02#S0031#8232693399 column=env:air_temp, timestamp=1798280778263, value=22.84
+ Z02#S0031#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0031#8232693399 column=env:humidity, timestamp=1798280778263, value=73.59
+ Z02#S0031#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0031#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0031
+ Z02#S0031#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z02#S0031#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z02#S0031#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=32.90
+ Z02#S0031#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=21.67
+10 row(s) in 0.0140 seconds
+
+TIMING|latest_10_by_prefix|0.0166379
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=28.47
+ env:farm_zone timestamp=1798280778263, value=Z03
+ env:humidity timestamp=1798280778263, value=56.04
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0012
+ env:ts timestamp=1798280778263, value=2026-01-01 21:30:00
+ soil:ph_level timestamp=1798280778263, value=6.61
+ soil:soil_moisture timestamp=1798280778263, value=17.73
+ soil:soil_temp timestamp=1798280778263, value=22.56
+1 row(s) in 0.0060 seconds
+
+TIMING|point_get|0.0036931
+ROW  COLUMN+CELL
+ Z03#S0012#8232685299 column=env:air_temp, timestamp=1798280778263, value=22.76
+ Z03#S0012#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0012#8232685299 column=env:humidity, timestamp=1798280778263, value=75.24
+ Z03#S0012#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0012#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0012
+ Z03#S0012#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z03#S0012#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.42
+ Z03#S0012#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=13.32
+ Z03#S0012#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=19.72
+ Z03#S0012#8232686199 column=env:air_temp, timestamp=1798280778263, value=24.23
+ Z03#S0012#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0012#8232686199 column=env:humidity, timestamp=1798280778263, value=67.45
+ Z03#S0012#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0012#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0012
+ Z03#S0012#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z03#S0012#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.50
+ Z03#S0012#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=18.17
+ Z03#S0012#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=18.27
+ Z03#S0012#8232687099 column=env:air_temp, timestamp=1798280778263, value=24.70
+ Z03#S0012#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0012#8232687099 column=env:humidity, timestamp=1798280778263, value=69.66
+ Z03#S0012#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0012#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0012
+ Z03#S0012#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z03#S0012#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.25
+ Z03#S0012#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=10.16
+ Z03#S0012#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=19.58
+ Z03#S0012#8232687999 column=env:air_temp, timestamp=1798280778263, value=24.93
+ Z03#S0012#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0012#8232687999 column=env:humidity, timestamp=1798280778263, value=70.57
+ Z03#S0012#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0012#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0012
+ Z03#S0012#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z03#S0012#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.35
+ Z03#S0012#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=15.18
+ Z03#S0012#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=19.89
+ Z03#S0012#8232688899 column=env:air_temp, timestamp=1798280778263, value=23.46
+ Z03#S0012#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0012#8232688899 column=env:humidity, timestamp=1798280778263, value=68.24
+ Z03#S0012#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0012#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0012
+ Z03#S0012#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z03#S0012#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.49
+ Z03#S0012#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=11.83
+ Z03#S0012#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=21.83
+ Z03#S0012#8232689799 column=env:air_temp, timestamp=1798280778263, value=23.20
+ Z03#S0012#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0012#8232689799 column=env:humidity, timestamp=1798280778263, value=70.26
+ Z03#S0012#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0012#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0012
+ Z03#S0012#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z03#S0012#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.32
+ Z03#S0012#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=13.37
+ Z03#S0012#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=21.06
+ Z03#S0012#8232690699 column=env:air_temp, timestamp=1798280778263, value=27.95
+ Z03#S0012#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0012#8232690699 column=env:humidity, timestamp=1798280778263, value=71.33
+ Z03#S0012#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0012#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0012
+ Z03#S0012#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z03#S0012#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.32
+ Z03#S0012#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=14.79
+ Z03#S0012#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=21.16
+ Z03#S0012#8232691599 column=env:air_temp, timestamp=1798280778263, value=25.19
+ Z03#S0012#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0012#8232691599 column=env:humidity, timestamp=1798280778263, value=69.90
+ Z03#S0012#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0012#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0012
+ Z03#S0012#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z03#S0012#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.12
+ Z03#S0012#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=8.81
+ Z03#S0012#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.06
+ Z03#S0012#8232692499 column=env:air_temp, timestamp=1798280778263, value=24.06
+ Z03#S0012#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0012#8232692499 column=env:humidity, timestamp=1798280778263, value=64.15
+ Z03#S0012#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0012#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0012
+ Z03#S0012#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z03#S0012#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.20
+ Z03#S0012#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=16.54
+ Z03#S0012#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=21.22
+ Z03#S0012#8232693399 column=env:air_temp, timestamp=1798280778263, value=27.42
+ Z03#S0012#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z03
+ Z03#S0012#8232693399 column=env:humidity, timestamp=1798280778263, value=64.03
+ Z03#S0012#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z03#S0012#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0012
+ Z03#S0012#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z03#S0012#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.34
+ Z03#S0012#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=14.52
+ Z03#S0012#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=20.88
+10 row(s) in 0.0110 seconds
+
+TIMING|latest_10_by_prefix|0.0122667
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=34.31
+ env:farm_zone timestamp=1798280778263, value=Z04
+ env:humidity timestamp=1798280778263, value=44.15
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0018
+ env:ts timestamp=1798280778263, value=2026-01-01 12:30:00
+ soil:ph_level timestamp=1798280778263, value=6.39
+ soil:soil_moisture timestamp=1798280778263, value=31.43
+ soil:soil_temp timestamp=1798280778263, value=27.74
+1 row(s) in 0.0020 seconds
+
+TIMING|point_get|0.0028014
+ROW  COLUMN+CELL
+ Z04#S0018#8232685299 column=env:air_temp, timestamp=1798280778263, value=19.95
+ Z04#S0018#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0018#8232685299 column=env:humidity, timestamp=1798280778263, value=79.60
+ Z04#S0018#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0018#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0018
+ Z04#S0018#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z04#S0018#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.26
+ Z04#S0018#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=30.30
+ Z04#S0018#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.22
+ Z04#S0018#8232686199 column=env:air_temp, timestamp=1798280778263, value=21.82
+ Z04#S0018#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0018#8232686199 column=env:humidity, timestamp=1798280778263, value=75.88
+ Z04#S0018#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0018#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0018
+ Z04#S0018#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z04#S0018#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.13
+ Z04#S0018#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=29.74
+ Z04#S0018#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=20.08
+ Z04#S0018#8232687099 column=env:air_temp, timestamp=1798280778263, value=20.70
+ Z04#S0018#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0018#8232687099 column=env:humidity, timestamp=1798280778263, value=80.13
+ Z04#S0018#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0018#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0018
+ Z04#S0018#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z04#S0018#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.34
+ Z04#S0018#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=30.57
+ Z04#S0018#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.69
+ Z04#S0018#8232687999 column=env:air_temp, timestamp=1798280778263, value=20.96
+ Z04#S0018#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0018#8232687999 column=env:humidity, timestamp=1798280778263, value=80.88
+ Z04#S0018#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=2.4
+ Z04#S0018#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0018
+ Z04#S0018#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z04#S0018#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.12
+ Z04#S0018#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=30.94
+ Z04#S0018#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.77
+ Z04#S0018#8232688899 column=env:air_temp, timestamp=1798280778263, value=22.51
+ Z04#S0018#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0018#8232688899 column=env:humidity, timestamp=1798280778263, value=80.66
+ Z04#S0018#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0018#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0018
+ Z04#S0018#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z04#S0018#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.23
+ Z04#S0018#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=31.73
+ Z04#S0018#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.27
+ Z04#S0018#8232689799 column=env:air_temp, timestamp=1798280778263, value=20.76
+ Z04#S0018#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0018#8232689799 column=env:humidity, timestamp=1798280778263, value=73.55
+ Z04#S0018#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0018#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0018
+ Z04#S0018#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z04#S0018#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.24
+ Z04#S0018#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=29.43
+ Z04#S0018#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=21.47
+ Z04#S0018#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.33
+ Z04#S0018#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0018#8232690699 column=env:humidity, timestamp=1798280778263, value=78.41
+ Z04#S0018#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0018#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0018
+ Z04#S0018#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z04#S0018#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z04#S0018#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=33.00
+ Z04#S0018#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=20.48
+ Z04#S0018#8232691599 column=env:air_temp, timestamp=1798280778263, value=21.93
+ Z04#S0018#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0018#8232691599 column=env:humidity, timestamp=1798280778263, value=81.50
+ Z04#S0018#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0018#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0018
+ Z04#S0018#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z04#S0018#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.30
+ Z04#S0018#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=30.49
+ Z04#S0018#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.07
+ Z04#S0018#8232692499 column=env:air_temp, timestamp=1798280778263, value=22.52
+ Z04#S0018#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0018#8232692499 column=env:humidity, timestamp=1798280778263, value=75.46
+ Z04#S0018#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0018#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0018
+ Z04#S0018#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z04#S0018#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z04#S0018#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=31.60
+ Z04#S0018#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=21.37
+ Z04#S0018#8232693399 column=env:air_temp, timestamp=1798280778263, value=23.54
+ Z04#S0018#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0018#8232693399 column=env:humidity, timestamp=1798280778263, value=70.00
+ Z04#S0018#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0018#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0018
+ Z04#S0018#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z04#S0018#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.23
+ Z04#S0018#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=29.78
+ Z04#S0018#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=21.29
+10 row(s) in 0.0130 seconds
+
+TIMING|latest_10_by_prefix|0.01399
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=25.82
+ env:farm_zone timestamp=1798280778263, value=Z04
+ env:humidity timestamp=1798280778263, value=68.65
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0048
+ env:ts timestamp=1798280778263, value=2026-01-01 07:30:00
+ soil:ph_level timestamp=1798280778263, value=6.53
+ soil:soil_moisture timestamp=1798280778263, value=34.10
+ soil:soil_temp timestamp=1798280778263, value=22.70
+1 row(s) in 0.0040 seconds
+
+TIMING|point_get|0.0031932
+ROW  COLUMN+CELL
+ Z04#S0048#8232685299 column=env:air_temp, timestamp=1798280778263, value=20.74
+ Z04#S0048#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232685299 column=env:humidity, timestamp=1798280778263, value=80.81
+ Z04#S0048#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z04#S0048#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.41
+ Z04#S0048#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=32.02
+ Z04#S0048#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.26
+ Z04#S0048#8232686199 column=env:air_temp, timestamp=1798280778263, value=20.83
+ Z04#S0048#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232686199 column=env:humidity, timestamp=1798280778263, value=86.04
+ Z04#S0048#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=3.1
+ Z04#S0048#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z04#S0048#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z04#S0048#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=37.33
+ Z04#S0048#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=20.31
+ Z04#S0048#8232687099 column=env:air_temp, timestamp=1798280778263, value=21.43
+ Z04#S0048#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232687099 column=env:humidity, timestamp=1798280778263, value=79.80
+ Z04#S0048#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z04#S0048#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z04#S0048#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=29.02
+ Z04#S0048#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.28
+ Z04#S0048#8232687999 column=env:air_temp, timestamp=1798280778263, value=21.42
+ Z04#S0048#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232687999 column=env:humidity, timestamp=1798280778263, value=78.44
+ Z04#S0048#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z04#S0048#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.42
+ Z04#S0048#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=30.69
+ Z04#S0048#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.78
+ Z04#S0048#8232688899 column=env:air_temp, timestamp=1798280778263, value=18.72
+ Z04#S0048#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232688899 column=env:humidity, timestamp=1798280778263, value=75.30
+ Z04#S0048#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z04#S0048#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.56
+ Z04#S0048#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=32.29
+ Z04#S0048#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.51
+ Z04#S0048#8232689799 column=env:air_temp, timestamp=1798280778263, value=19.82
+ Z04#S0048#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232689799 column=env:humidity, timestamp=1798280778263, value=77.89
+ Z04#S0048#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z04#S0048#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.36
+ Z04#S0048#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=32.32
+ Z04#S0048#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=19.26
+ Z04#S0048#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.96
+ Z04#S0048#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232690699 column=env:humidity, timestamp=1798280778263, value=73.31
+ Z04#S0048#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z04#S0048#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.38
+ Z04#S0048#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=34.67
+ Z04#S0048#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=20.42
+ Z04#S0048#8232691599 column=env:air_temp, timestamp=1798280778263, value=22.46
+ Z04#S0048#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232691599 column=env:humidity, timestamp=1798280778263, value=73.80
+ Z04#S0048#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z04#S0048#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.27
+ Z04#S0048#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=35.19
+ Z04#S0048#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.75
+ Z04#S0048#8232692499 column=env:air_temp, timestamp=1798280778263, value=22.86
+ Z04#S0048#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232692499 column=env:humidity, timestamp=1798280778263, value=71.86
+ Z04#S0048#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z04#S0048#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.39
+ Z04#S0048#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=31.51
+ Z04#S0048#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=21.73
+ Z04#S0048#8232693399 column=env:air_temp, timestamp=1798280778263, value=22.33
+ Z04#S0048#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232693399 column=env:humidity, timestamp=1798280778263, value=72.29
+ Z04#S0048#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z04#S0048#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z04#S0048#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=34.50
+ Z04#S0048#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=22.08
+10 row(s) in 0.0090 seconds
+
+TIMING|latest_10_by_prefix|0.012329
+COLUMN  CELL
+ env:air_temp timestamp=1798280778263, value=24.80
+ env:farm_zone timestamp=1798280778263, value=Z01
+ env:humidity timestamp=1798280778263, value=65.08
+ env:rainfall_mm timestamp=1798280778263, value=0.0
+ env:sensor_id timestamp=1798280778263, value=S0025
+ env:ts timestamp=1798280778263, value=2026-01-01 21:15:00
+ soil:ph_level timestamp=1798280778263, value=6.30
+ soil:soil_moisture timestamp=1798280778263, value=32.69
+ soil:soil_temp timestamp=1798280778263, value=23.20
+1 row(s) in 0.0060 seconds
+
+TIMING|point_get|0.0031306
+ROW  COLUMN+CELL
+ Z01#S0025#8232685299 column=env:air_temp, timestamp=1798280778263, value=22.09
+ Z01#S0025#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232685299 column=env:humidity, timestamp=1798280778263, value=79.90
+ Z01#S0025#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z01#S0025#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z01#S0025#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=31.31
+ Z01#S0025#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=19.62
+ Z01#S0025#8232686199 column=env:air_temp, timestamp=1798280778263, value=19.56
+ Z01#S0025#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232686199 column=env:humidity, timestamp=1798280778263, value=76.95
+ Z01#S0025#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z01#S0025#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.25
+ Z01#S0025#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=34.94
+ Z01#S0025#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=20.40
+ Z01#S0025#8232687099 column=env:air_temp, timestamp=1798280778263, value=21.66
+ Z01#S0025#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232687099 column=env:humidity, timestamp=1798280778263, value=76.69
+ Z01#S0025#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z01#S0025#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.24
+ Z01#S0025#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=29.92
+ Z01#S0025#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.67
+ Z01#S0025#8232687999 column=env:air_temp, timestamp=1798280778263, value=22.14
+ Z01#S0025#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232687999 column=env:humidity, timestamp=1798280778263, value=77.09
+ Z01#S0025#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z01#S0025#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.20
+ Z01#S0025#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=33.26
+ Z01#S0025#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.54
+ Z01#S0025#8232688899 column=env:air_temp, timestamp=1798280778263, value=21.44
+ Z01#S0025#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232688899 column=env:humidity, timestamp=1798280778263, value=78.15
+ Z01#S0025#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z01#S0025#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.36
+ Z01#S0025#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=31.44
+ Z01#S0025#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=21.45
+ Z01#S0025#8232689799 column=env:air_temp, timestamp=1798280778263, value=23.02
+ Z01#S0025#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232689799 column=env:humidity, timestamp=1798280778263, value=80.30
+ Z01#S0025#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z01#S0025#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.33
+ Z01#S0025#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=29.03
+ Z01#S0025#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=21.99
+ Z01#S0025#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.14
+ Z01#S0025#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232690699 column=env:humidity, timestamp=1798280778263, value=76.14
+ Z01#S0025#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=5.6
+ Z01#S0025#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z01#S0025#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z01#S0025#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=30.80
+ Z01#S0025#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=21.73
+ Z01#S0025#8232691599 column=env:air_temp, timestamp=1798280778263, value=20.97
+ Z01#S0025#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232691599 column=env:humidity, timestamp=1798280778263, value=74.46
+ Z01#S0025#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z01#S0025#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.33
+ Z01#S0025#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=33.56
+ Z01#S0025#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.33
+ Z01#S0025#8232692499 column=env:air_temp, timestamp=1798280778263, value=21.45
+ Z01#S0025#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232692499 column=env:humidity, timestamp=1798280778263, value=81.24
+ Z01#S0025#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z01#S0025#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.19
+ Z01#S0025#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=34.23
+ Z01#S0025#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=22.78
+ Z01#S0025#8232693399 column=env:air_temp, timestamp=1798280778263, value=21.24
+ Z01#S0025#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z01
+ Z01#S0025#8232693399 column=env:humidity, timestamp=1798280778263, value=71.37
+ Z01#S0025#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z01#S0025#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0025
+ Z01#S0025#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z01#S0025#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.31
+ Z01#S0025#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=31.82
+ Z01#S0025#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=20.83
+10 row(s) in 0.0140 seconds
+
+TIMING|latest_10_by_prefix|0.0128667
+ROW  COLUMN+CELL
+ Z04#S0048#8232685299 column=env:air_temp, timestamp=1798280778263, value=20.74
+ Z04#S0048#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232685299 column=env:humidity, timestamp=1798280778263, value=80.81
+ Z04#S0048#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z04#S0048#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.41
+ Z04#S0048#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=32.02
+ Z04#S0048#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.26
+ Z04#S0048#8232686199 column=env:air_temp, timestamp=1798280778263, value=20.83
+ Z04#S0048#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232686199 column=env:humidity, timestamp=1798280778263, value=86.04
+ Z04#S0048#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=3.1
+ Z04#S0048#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z04#S0048#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z04#S0048#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=37.33
+ Z04#S0048#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=20.31
+ Z04#S0048#8232687099 column=env:air_temp, timestamp=1798280778263, value=21.43
+ Z04#S0048#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232687099 column=env:humidity, timestamp=1798280778263, value=79.80
+ Z04#S0048#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z04#S0048#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z04#S0048#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=29.02
+ Z04#S0048#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.28
+ Z04#S0048#8232687999 column=env:air_temp, timestamp=1798280778263, value=21.42
+ Z04#S0048#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232687999 column=env:humidity, timestamp=1798280778263, value=78.44
+ Z04#S0048#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z04#S0048#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.42
+ Z04#S0048#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=30.69
+ Z04#S0048#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.78
+ Z04#S0048#8232688899 column=env:air_temp, timestamp=1798280778263, value=18.72
+ Z04#S0048#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232688899 column=env:humidity, timestamp=1798280778263, value=75.30
+ Z04#S0048#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z04#S0048#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.56
+ Z04#S0048#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=32.29
+ Z04#S0048#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.51
+ Z04#S0048#8232689799 column=env:air_temp, timestamp=1798280778263, value=19.82
+ Z04#S0048#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232689799 column=env:humidity, timestamp=1798280778263, value=77.89
+ Z04#S0048#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z04#S0048#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.36
+ Z04#S0048#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=32.32
+ Z04#S0048#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=19.26
+ Z04#S0048#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.96
+ Z04#S0048#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232690699 column=env:humidity, timestamp=1798280778263, value=73.31
+ Z04#S0048#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z04#S0048#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.38
+ Z04#S0048#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=34.67
+ Z04#S0048#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=20.42
+ Z04#S0048#8232691599 column=env:air_temp, timestamp=1798280778263, value=22.46
+ Z04#S0048#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232691599 column=env:humidity, timestamp=1798280778263, value=73.80
+ Z04#S0048#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z04#S0048#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.27
+ Z04#S0048#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=35.19
+ Z04#S0048#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.75
+ Z04#S0048#8232692499 column=env:air_temp, timestamp=1798280778263, value=22.86
+ Z04#S0048#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232692499 column=env:humidity, timestamp=1798280778263, value=71.86
+ Z04#S0048#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z04#S0048#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.39
+ Z04#S0048#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=31.51
+ Z04#S0048#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=21.73
+ Z04#S0048#8232693399 column=env:air_temp, timestamp=1798280778263, value=22.33
+ Z04#S0048#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z04
+ Z04#S0048#8232693399 column=env:humidity, timestamp=1798280778263, value=72.29
+ Z04#S0048#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z04#S0048#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0048
+ Z04#S0048#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z04#S0048#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z04#S0048#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=34.50
+ Z04#S0048#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=22.08
+10 row(s) in 0.0610 seconds
+
+TIMING|full_scan_filter|0.0624347
+ROW  COLUMN+CELL
+ Z02#S0001#8232685299 column=env:air_temp, timestamp=1798280778263, value=21.14
+ Z02#S0001#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232685299 column=env:humidity, timestamp=1798280778263, value=79.81
+ Z02#S0001#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z02#S0001#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.49
+ Z02#S0001#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=30.94
+ Z02#S0001#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=19.32
+ Z02#S0001#8232686199 column=env:air_temp, timestamp=1798280778263, value=18.24
+ Z02#S0001#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232686199 column=env:humidity, timestamp=1798280778263, value=71.38
+ Z02#S0001#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z02#S0001#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.33
+ Z02#S0001#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=31.53
+ Z02#S0001#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=21.11
+ Z02#S0001#8232687099 column=env:air_temp, timestamp=1798280778263, value=20.81
+ Z02#S0001#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232687099 column=env:humidity, timestamp=1798280778263, value=75.14
+ Z02#S0001#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z02#S0001#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.45
+ Z02#S0001#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=33.93
+ Z02#S0001#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=21.53
+ Z02#S0001#8232687999 column=env:air_temp, timestamp=1798280778263, value=19.73
+ Z02#S0001#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232687999 column=env:humidity, timestamp=1798280778263, value=80.21
+ Z02#S0001#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z02#S0001#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.25
+ Z02#S0001#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=29.56
+ Z02#S0001#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=20.09
+ Z02#S0001#8232688899 column=env:air_temp, timestamp=1798280778263, value=19.79
+ Z02#S0001#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232688899 column=env:humidity, timestamp=1798280778263, value=79.13
+ Z02#S0001#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z02#S0001#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.55
+ Z02#S0001#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=33.47
+ Z02#S0001#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=19.37
+ Z02#S0001#8232689799 column=env:air_temp, timestamp=1798280778263, value=21.89
+ Z02#S0001#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232689799 column=env:humidity, timestamp=1798280778263, value=77.69
+ Z02#S0001#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z02#S0001#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.43
+ Z02#S0001#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=32.92
+ Z02#S0001#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=21.32
+ Z02#S0001#8232690699 column=env:air_temp, timestamp=1798280778263, value=20.66
+ Z02#S0001#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232690699 column=env:humidity, timestamp=1798280778263, value=75.60
+ Z02#S0001#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z02#S0001#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.28
+ Z02#S0001#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=36.35
+ Z02#S0001#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=21.18
+ Z02#S0001#8232691599 column=env:air_temp, timestamp=1798280778263, value=21.57
+ Z02#S0001#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232691599 column=env:humidity, timestamp=1798280778263, value=74.42
+ Z02#S0001#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z02#S0001#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.34
+ Z02#S0001#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=33.50
+ Z02#S0001#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=20.99
+ Z02#S0001#8232692499 column=env:air_temp, timestamp=1798280778263, value=21.15
+ Z02#S0001#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232692499 column=env:humidity, timestamp=1798280778263, value=78.08
+ Z02#S0001#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z02#S0001#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.36
+ Z02#S0001#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=31.52
+ Z02#S0001#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=20.50
+ Z02#S0001#8232693399 column=env:air_temp, timestamp=1798280778263, value=24.74
+ Z02#S0001#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0001#8232693399 column=env:humidity, timestamp=1798280778263, value=69.51
+ Z02#S0001#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0001#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0001
+ Z02#S0001#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z02#S0001#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.27
+ Z02#S0001#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=31.96
+ Z02#S0001#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=22.52
+10 row(s) in 0.0150 seconds
+
+TIMING|full_scan_filter|0.0161981
+ROW  COLUMN+CELL
+ Z02#S0021#8232685299 column=env:air_temp, timestamp=1798280778263, value=19.48
+ Z02#S0021#8232685299 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232685299 column=env:humidity, timestamp=1798280778263, value=80.63
+ Z02#S0021#8232685299 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232685299 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232685299 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:45:00
+ Z02#S0021#8232685299 column=soil:ph_level, timestamp=1798280778263, value=6.52
+ Z02#S0021#8232685299 column=soil:soil_moisture, timestamp=1798280778263, value=33.09
+ Z02#S0021#8232685299 column=soil:soil_temp, timestamp=1798280778263, value=20.36
+ Z02#S0021#8232686199 column=env:air_temp, timestamp=1798280778263, value=21.98
+ Z02#S0021#8232686199 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232686199 column=env:humidity, timestamp=1798280778263, value=84.58
+ Z02#S0021#8232686199 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232686199 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232686199 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:30:00
+ Z02#S0021#8232686199 column=soil:ph_level, timestamp=1798280778263, value=6.35
+ Z02#S0021#8232686199 column=soil:soil_moisture, timestamp=1798280778263, value=35.91
+ Z02#S0021#8232686199 column=soil:soil_temp, timestamp=1798280778263, value=21.40
+ Z02#S0021#8232687099 column=env:air_temp, timestamp=1798280778263, value=20.96
+ Z02#S0021#8232687099 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232687099 column=env:humidity, timestamp=1798280778263, value=81.28
+ Z02#S0021#8232687099 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232687099 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232687099 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:15:00
+ Z02#S0021#8232687099 column=soil:ph_level, timestamp=1798280778263, value=6.38
+ Z02#S0021#8232687099 column=soil:soil_moisture, timestamp=1798280778263, value=33.85
+ Z02#S0021#8232687099 column=soil:soil_temp, timestamp=1798280778263, value=20.25
+ Z02#S0021#8232687999 column=env:air_temp, timestamp=1798280778263, value=21.75
+ Z02#S0021#8232687999 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232687999 column=env:humidity, timestamp=1798280778263, value=78.15
+ Z02#S0021#8232687999 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232687999 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232687999 column=env:ts, timestamp=1798280778263, value=2026-01-02 00:00:00
+ Z02#S0021#8232687999 column=soil:ph_level, timestamp=1798280778263, value=6.47
+ Z02#S0021#8232687999 column=soil:soil_moisture, timestamp=1798280778263, value=30.26
+ Z02#S0021#8232687999 column=soil:soil_temp, timestamp=1798280778263, value=21.16
+ Z02#S0021#8232688899 column=env:air_temp, timestamp=1798280778263, value=22.20
+ Z02#S0021#8232688899 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232688899 column=env:humidity, timestamp=1798280778263, value=74.93
+ Z02#S0021#8232688899 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232688899 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232688899 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:45:00
+ Z02#S0021#8232688899 column=soil:ph_level, timestamp=1798280778263, value=6.60
+ Z02#S0021#8232688899 column=soil:soil_moisture, timestamp=1798280778263, value=35.64
+ Z02#S0021#8232688899 column=soil:soil_temp, timestamp=1798280778263, value=20.97
+ Z02#S0021#8232689799 column=env:air_temp, timestamp=1798280778263, value=20.89
+ Z02#S0021#8232689799 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232689799 column=env:humidity, timestamp=1798280778263, value=76.10
+ Z02#S0021#8232689799 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232689799 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232689799 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:30:00
+ Z02#S0021#8232689799 column=soil:ph_level, timestamp=1798280778263, value=6.41
+ Z02#S0021#8232689799 column=soil:soil_moisture, timestamp=1798280778263, value=32.68
+ Z02#S0021#8232689799 column=soil:soil_temp, timestamp=1798280778263, value=20.99
+ Z02#S0021#8232690699 column=env:air_temp, timestamp=1798280778263, value=21.52
+ Z02#S0021#8232690699 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232690699 column=env:humidity, timestamp=1798280778263, value=71.68
+ Z02#S0021#8232690699 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232690699 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232690699 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:15:00
+ Z02#S0021#8232690699 column=soil:ph_level, timestamp=1798280778263, value=6.34
+ Z02#S0021#8232690699 column=soil:soil_moisture, timestamp=1798280778263, value=32.27
+ Z02#S0021#8232690699 column=soil:soil_temp, timestamp=1798280778263, value=21.38
+ Z02#S0021#8232691599 column=env:air_temp, timestamp=1798280778263, value=20.68
+ Z02#S0021#8232691599 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232691599 column=env:humidity, timestamp=1798280778263, value=72.18
+ Z02#S0021#8232691599 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232691599 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232691599 column=env:ts, timestamp=1798280778263, value=2026-01-01 23:00:00
+ Z02#S0021#8232691599 column=soil:ph_level, timestamp=1798280778263, value=6.37
+ Z02#S0021#8232691599 column=soil:soil_moisture, timestamp=1798280778263, value=33.24
+ Z02#S0021#8232691599 column=soil:soil_temp, timestamp=1798280778263, value=21.24
+ Z02#S0021#8232692499 column=env:air_temp, timestamp=1798280778263, value=21.29
+ Z02#S0021#8232692499 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232692499 column=env:humidity, timestamp=1798280778263, value=72.96
+ Z02#S0021#8232692499 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232692499 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232692499 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:45:00
+ Z02#S0021#8232692499 column=soil:ph_level, timestamp=1798280778263, value=6.45
+ Z02#S0021#8232692499 column=soil:soil_moisture, timestamp=1798280778263, value=36.51
+ Z02#S0021#8232692499 column=soil:soil_temp, timestamp=1798280778263, value=20.07
+ Z02#S0021#8232693399 column=env:air_temp, timestamp=1798280778263, value=23.99
+ Z02#S0021#8232693399 column=env:farm_zone, timestamp=1798280778263, value=Z02
+ Z02#S0021#8232693399 column=env:humidity, timestamp=1798280778263, value=73.74
+ Z02#S0021#8232693399 column=env:rainfall_mm, timestamp=1798280778263, value=0.0
+ Z02#S0021#8232693399 column=env:sensor_id, timestamp=1798280778263, value=S0021
+ Z02#S0021#8232693399 column=env:ts, timestamp=1798280778263, value=2026-01-01 22:30:00
+ Z02#S0021#8232693399 column=soil:ph_level, timestamp=1798280778263, value=6.54
+ Z02#S0021#8232693399 column=soil:soil_moisture, timestamp=1798280778263, value=32.56
+ Z02#S0021#8232693399 column=soil:soil_temp, timestamp=1798280778263, value=21.04
+10 row(s) in 0.0160 seconds
+
+TIMING|full_scan_filter|0.0165851

@@ -1,0 +1,12 @@
+{
+  "rows": 100000,
+  "sensors": 100,
+  "dry_zone": "Z03",
+  "faulty_sensors": [
+    "S0003",
+    "S0014",
+    "S0081",
+    "S0094"
+  ],
+  "fault_rows": 3984
+}
